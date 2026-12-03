@@ -12,12 +12,16 @@ This is a documentation-only repository for [darkinterview.com](https://darkinte
 
 ## Structure
 
-Interview questions are organized by company in separate directories:
-- `openai/` - OpenAI interview questions
-- `anthropic/` - Anthropic interview questions
-- `databricks/` - Databricks interview questions
-- `perplexity/` - Perplexity interview questions
-- `xai/` - xAI interview questions
+Interview questions are organized by company, one directory per company slug on darkinterview.com (`openai/`, `anthropic/`, `meta/`, ...). `README.md` lists every company and question file in its "Companies Covered" table and "Repository Structure" tree; update both when adding a question or company.
+
+## Relationship to darkinterview.com
+
+This repo is a public funnel to darkinterview.com. It mirrors the questions marked free on the site (`is_free`), plus some older questions that were free when added and stay here.
+
+- A question's body comes from the site's question Markdown with the frontmatter and the `<QuestionTags />` line removed, and `<Callout type="...">` blocks turned into GitHub alerts (`> [!TIP]`).
+- LeetCode-style questions on the site have no Markdown body, so their files are rendered from the problem statement, examples, constraints and Python solution.
+- Each question file ends with a footer after a `<!-- darkinterview-footer -->` marker that links to the question's page on darkinterview.com (free questions) or to the company's question bank (older questions). Keep it when editing a file.
+- Leave archived questions out.
 
 Each question is a standalone markdown file containing:
 - Problem description and requirements

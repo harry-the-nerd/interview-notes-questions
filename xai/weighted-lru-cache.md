@@ -445,3 +445,8 @@ class WeightedLRUCache:
 | Use case          | Uniform item sizes  | Variable item sizes   |
 | Implementation    | Simpler             | Slightly more complex |
 | Memory efficiency | Lower (fixed slots) | Higher (flexible)     |
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [xAI question bank](https://darkinterview.com/collections/xai) on DarkInterview.*

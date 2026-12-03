@@ -289,3 +289,8 @@ assert per_entity_rate_limiter(
     1,
 ) == [True, False]
 ```
+
+<!-- darkinterview-footer -->
+---
+
+*This question is free on DarkInterview. [Practice it in the browser](https://darkinterview.com/collections/roblox/questions/e633de6b-c41f-4f62-a995-9ee99ba38bfc), and browse the full, regularly updated [Roblox question bank](https://darkinterview.com/collections/roblox).*

@@ -563,3 +563,8 @@ print(system.display_all_live_orders())
 Where N = total orders, K = orders per user, S = number of streams.
 
 Space complexity: O(N) for orders + O(U) for user index, where U = number of users.
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Coinbase question bank](https://darkinterview.com/collections/coinbase) on DarkInterview.*

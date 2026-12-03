@@ -21,16 +21,18 @@ You're also given three arrays with length `k`:
 - You may **only travel along contiguous cells of the same transportation mode** (i.e., same digit)
 - You **cannot switch modes** mid-journey in the base problem
 - You **cannot move between cells of different modes**, nor can you cross roadblocks (`'X'`)
+- A valid route must traverse at least one digit cell; moving directly from an adjacent `'S'` to `'D'` is not a valid commute
 
 For each mode `i` (0-indexed), the time and cost to traverse a single block are given by `times[i]` and `costs[i]`, respectively.
 
-The **total travel time** and **total cost** are calculated as the **sum** of the time and cost for **each mode cell traversed** along the path from `'S'` to `'D'`. Note that `'S'` and `'D'` are special cells (not mode cells) and do not contribute to the cost.
+The **total travel time** and **total cost** are calculated as the **sum** of the time and cost for **each mode cell traversed** along the path from `'S'` to `'D'`. Note that `'S'` and `'D'` are special cells (not mode cells) and contribute neither time nor cost.
 
 ## Objective
 
 Return the **name of the transportation mode** that yields the **minimum total time** from `'S'` to `'D'`.
 
 - If **multiple modes** result in the same minimum time, return the one with the **lowest total cost**
+- If multiple modes also tie on total cost, returning any tied mode is acceptable
 - Return an **empty string** `""` if no valid route exists
 
 ## Example
@@ -78,7 +80,7 @@ Row 1: 2   2   2   2   X
 - `1 <= times[i], costs[i] <= 100`
 - Grid contains exactly one `'S'` and one `'D'`
 
-## Approach 1: Multi-Pass BFS (Naive Solution)
+## Approach 1: Per-Mode BFS
 
 ### Algorithm
 
@@ -91,11 +93,8 @@ For each transportation mode:
 After all BFS runs, compare results and return the optimal mode.
 
 ### Time Complexity
-- **O(k × r × c)** where:
-  - `k` = number of modes
-  - `r` = number of rows
-  - `c` = number of columns
-- We run BFS `k` times, and each BFS visits O(r × c) cells
+- **O(r × c + k)**, which is **O(r × c)** under the given constraints
+- The initial scan takes O(r × c). Although we start one BFS per mode, the mode cells are disjoint: a digit cell can only be visited by the BFS for its own mode. The `k` searches add only O(k) initialization overhead beyond the total number of visited cells.
 
 ### Space Complexity
 - **O(r × c)** for the visited set and queue
@@ -161,8 +160,9 @@ def findOptimalCommute(grid: List[List[str]], modes: List[str],
                     (nr, nc) not in visited):
                     cell = grid[nr][nc]
 
-                    # Can move to this cell if it matches our mode or is destination
-                    if cell == mode_digit or cell == 'D':
+                    # A valid route must traverse at least one mode cell before D.
+                    can_enter_dest = cell == 'D' and dist > 0
+                    if cell == mode_digit or can_enter_dest:
                         visited.add((nr, nc))
                         # Don't increment distance for destination (D is not a mode cell)
                         new_dist = dist if cell == 'D' else dist + 1
@@ -171,32 +171,31 @@ def findOptimalCommute(grid: List[List[str]], modes: List[str],
     return best_mode
 ```
 
-## Approach 2: Single-Pass BFS (Optimized Solution)
+## Approach 2: Single-Pass BFS
 
-The key insight is that we can run **one BFS** from the start and explore **all modes simultaneously** by tracking which mode each cell belongs to.
+We can also run **one BFS** from the start and explore **all modes simultaneously** by tracking which mode each queued path uses. This avoids maintaining a separate queue for every mode, although it does not improve the asymptotic complexity under this fixed-cell model.
 
 ### Algorithm
 
-1. Start BFS from `'S'`, adding all adjacent cells (regardless of mode) to the queue
+1. Start BFS from `'S'`, adding every adjacent digit cell to the queue. Do not enqueue `'D'` directly because a valid route must use at least one mode cell
 2. For each cell in the queue, track `(row, col, mode_used, distance)`
 3. Only add a neighbor to the queue if:
    - It matches the current mode being used, OR
    - It's the destination `'D'`
-4. Each cell can only be visited **once per mode** (use a set to track `(row, col, mode)`)
+4. Track visited states as `(row, col, mode)`
 5. When reaching `'D'`, calculate time and cost, and update the best result
 
-### Key Optimization
+### Key Insight
 
-By tracking `(row, col, mode)` in the visited set, we ensure each `(cell, mode)` pair is processed at most once.
+By tracking `(row, col, mode)` in the visited set, we ensure each state is processed at most once.
 
-**Crucially**: Each grid cell has a fixed mode digit (e.g., '1', '2', etc.). A cell with mode '1' can only be visited when traveling using mode 1. Therefore, although we track `(row, col, mode)` in the visited set, **each cell is visited exactly once** (by its designated mode), not k times.
+**Crucially**: Each digit cell has a fixed mode (for example, a `'1'` cell can only be visited using mode 1). Therefore, each reachable digit cell is visited at most once. The destination may be reached once per mode because `(D, mode)` states are distinct.
 
-This gives us **O(r × c)** total cell visits instead of O(k × r × c).
+Like the per-mode approach, this processes O(r × c + k) states in total. Its benefit is using one coordinated traversal rather than improving the worst-case asymptotic bound.
 
 ### Time Complexity
-- **O(r × c)** - Each cell is visited exactly once by its designated mode
-- More precisely: **O(r × c + E)** where E is the number of edges (at most 4 × r × c)
-- This is a significant improvement over the naive approach's O(k × r × c)
+- **O(r × c + k)**, which is **O(r × c)** under the given constraints
+- Each digit cell is visited at most once, and the destination is processed at most once per mode
 
 ### Space Complexity
 - **O(r × c)** for the visited set and queue
@@ -282,13 +281,16 @@ def findOptimalCommuteOptimized(grid: List[List[str]], modes: List[str],
 
 ## Follow-Up 1: Allow Mode Switching with Cost
 
-**Question:** What if you can switch transportation modes mid-journey, but each switch incurs an additional cost of `x` dollars (and potentially additional time `t` minutes)?
+**Question:** What if you can switch transportation modes mid-journey, but each switch incurs an additional `switch_cost` dollars and `switch_time` minutes?
 
 ### Modified Problem
 
-- You can now switch modes at any cell
-- Each switch adds `switch_cost` dollars and `switch_time` minutes to the total
-- Find the optimal path considering both travel and switch costs
+- You may move between adjacent digit cells with different modes
+- Moving from a mode-`a` cell into a mode-`b` cell, where `a != b`, counts as one switch and adds `switch_cost` dollars and `switch_time` minutes
+- Choosing the first mode when leaving `'S'` does not count as a switch
+- Assume `switch_time >= 0` and `switch_cost >= 0`
+- Minimize total travel time; among routes with the same total time, minimize total cost
+- Return the route as a list of coordinates, including `'S'` and `'D'`, together with its total time and total cost. Return `None` if no route exists
 
 ### Solution Approach
 
@@ -296,24 +298,39 @@ Use **Dijkstra's algorithm** with a priority queue:
 
 1. State: `(total_time, total_cost, row, col, current_mode)`
 2. Priority: Sort by `(total_time, total_cost)` (time first, then cost)
-3. Maintain a distance matrix: `best[row][col][mode]` to track the best time/cost to reach each cell with each mode
+3. Maintain the shortest-known `(time, cost)` for each `(row, col, mode)` state
 4. When exploring neighbors:
+   - Derive the neighbor's mode directly from its digit (`next_mode_idx = int(cell) - 1`)
    - **Same mode**: Add normal travel time/cost
    - **Different mode**: Add travel time/cost + switch penalties
+5. Record a predecessor whenever a state improves, then follow those pointers backward from `'D'` to reconstruct the route
+
+In this grid model, each non-special cell has exactly one mode digit, so trying every possible mode at every cell is unnecessary. We explore the four neighboring cells, and each neighbor's digit determines the next mode. Keeping `current_mode` in the state makes the switch calculation explicit and supports variants in which a cell allows multiple modes.
+
+A plain DFS with memoization is not a good fit because the grid is a cyclic, weighted graph rather than a DAG. Dijkstra's algorithm safely settles states in optimal `(time, cost)` order. If a generalized version allows several modes at one cell, memoizing by coordinate alone would also be insufficient; the current mode must be part of the state.
+
+The coordinate route fully identifies the mode sequence because every traversed digit cell maps to exactly one mode.
 
 ### Time Complexity
-- **O((r × c × k) log(r × c × k))** using a priority queue
-- Each cell can be visited up to `k` times (once per mode)
+- **This grid model**: **O((r × c) log(r × c))**, because both the number of states and the number of grid edges are O(r × c)
+- **Generalized multi-mode variant**: **O((V + E) log V)**, where `V` is the number of `(cell, mode)` states and `E` is the number of valid transitions between them
+
+### Space Complexity
+- **O(r × c)** in this grid model for the priority queue, best-known distances, and predecessor map
 
 ### Implementation:
 
 ```python
 import heapq
-from typing import List
+from typing import List, Optional, Tuple
+
+Coordinate = Tuple[int, int]
+CommuteResult = Tuple[List[Coordinate], int, int]
 
 def findOptimalCommuteWithSwitching(grid: List[List[str]], modes: List[str],
                                     times: List[int], costs: List[int],
-                                    switch_time: int, switch_cost: int) -> str:
+                                    switch_time: int,
+                                    switch_cost: int) -> Optional[CommuteResult]:
     rows, cols = len(grid), len(grid[0])
 
     # Find start and destination
@@ -326,39 +343,34 @@ def findOptimalCommuteWithSwitching(grid: List[List[str]], modes: List[str],
                 dest = (r, c)
 
     if not start or not dest:
-        return ""
+        return None
+
+    # Use mode -1 only for the initial state at S.
+    start_state = (start[0], start[1], -1)
 
     # Priority queue: (total_time, total_cost, row, col, mode_idx)
-    pq = []
-
-    # Initialize with all modes from start
-    for dr, dc in [(0, 1), (1, 0), (0, -1), (-1, 0)]:
-        nr, nc = start[0] + dr, start[1] + dc
-        if 0 <= nr < rows and 0 <= nc < cols:
-            cell = grid[nr][nc]
-            if cell.isdigit():
-                mode_idx = int(cell) - 1
-                heapq.heappush(pq, (times[mode_idx], costs[mode_idx], nr, nc, mode_idx))
-
-    # Track best (time, cost) for each (row, col, mode)
-    best = {}
+    pq = [(0, 0, start[0], start[1], -1)]
+    best = {start_state: (0, 0)}
+    parent = {}
 
     while pq:
         curr_time, curr_cost, r, c, mode_idx = heapq.heappop(pq)
-
-        # Check if we've seen this state with better time/cost
         state = (r, c, mode_idx)
-        if state in best:
-            best_time, best_cost = best[state]
-            if (curr_time > best_time or
-                (curr_time == best_time and curr_cost >= best_cost)):
-                continue
 
-        best[state] = (curr_time, curr_cost)
+        # Ignore stale priority-queue entries.
+        if best.get(state) != (curr_time, curr_cost):
+            continue
 
-        # Check if reached destination
-        if grid[r][c] == 'D':
-            return modes[mode_idx]
+        if (r, c) == dest:
+            path = []
+            current = state
+            while True:
+                path.append((current[0], current[1]))
+                if current == start_state:
+                    break
+                current = parent[current]
+            path.reverse()
+            return path, curr_time, curr_cost
 
         # Explore neighbors
         for dr, dc in [(0, 1), (1, 0), (0, -1), (-1, 0)]:
@@ -367,54 +379,43 @@ def findOptimalCommuteWithSwitching(grid: List[List[str]], modes: List[str],
             if 0 <= nr < rows and 0 <= nc < cols:
                 cell = grid[nr][nc]
 
-                if cell == 'X':
-                    continue
-
-                # Special case: destination
                 if cell == 'D':
-                    # Move to destination with current mode (no additional cost)
-                    next_state = (nr, nc, mode_idx)
-                    if next_state in best:
-                        best_time, best_cost = best[next_state]
-                        if (curr_time > best_time or
-                            (curr_time == best_time and curr_cost >= best_cost)):
-                            continue
-                    heapq.heappush(pq, (curr_time, curr_cost, nr, nc, mode_idx))
-                    continue
-
-                # Try all possible modes for next cell
-                for next_mode_idx in range(len(modes)):
-                    next_mode_digit = str(next_mode_idx + 1)
-
-                    # Check if this mode is valid for the cell
-                    if cell != next_mode_digit:
+                    # A route cannot move directly from S to D without a mode.
+                    if mode_idx == -1:
                         continue
-
-                    # Calculate new time and cost
+                    next_mode_idx = mode_idx
+                    new_time, new_cost = curr_time, curr_cost
+                elif cell.isdigit():
+                    next_mode_idx = int(cell) - 1
                     new_time = curr_time + times[next_mode_idx]
                     new_cost = curr_cost + costs[next_mode_idx]
 
-                    # Add switch penalty if changing modes
-                    if next_mode_idx != mode_idx:
+                    # Selecting the first mode is not a switch.
+                    if mode_idx != -1 and next_mode_idx != mode_idx:
                         new_time += switch_time
                         new_cost += switch_cost
+                else:
+                    # Skip S, X, and any unsupported cell value.
+                    continue
 
-                    # Check if this is better than previous visit
-                    next_state = (nr, nc, next_mode_idx)
-                    if next_state in best:
-                        best_time, best_cost = best[next_state]
-                        if (new_time > best_time or
-                            (new_time == best_time and new_cost >= best_cost)):
-                            continue
+                next_state = (nr, nc, next_mode_idx)
+                candidate = (new_time, new_cost)
+                if candidate < best.get(next_state, (float('inf'), float('inf'))):
+                    best[next_state] = candidate
+                    parent[next_state] = state
+                    heapq.heappush(
+                        pq,
+                        (new_time, new_cost, nr, nc, next_mode_idx)
+                    )
 
-                    heapq.heappush(pq, (new_time, new_cost, nr, nc, next_mode_idx))
-
-    return ""  # No path found
+    return None
 ```
 
 ## Follow-Up 2: Limited Number of Mode Switches
 
 **Question:** What if you can switch modes at most `max_switches` times?
+
+Return the same route, total time, and total cost as in Follow-Up 1, subject to the switch limit.
 
 ### Solution Approach
 
@@ -425,28 +426,13 @@ Modify the Dijkstra's algorithm to include the number of switches in the state:
 3. Only allow switching if `switches_used < max_switches`
 
 ### Time Complexity
-- **O((r × c × k × max_switches) log(r × c × k × max_switches))**
+- **Fixed-digit grid**: **O(r × c × (max_switches + 1) × log(r × c × (max_switches + 1)))**
+- For a generalized model with multiple modes per cell, express the bound as **O((V + E) log V)** over the expanded states and transitions
 
-## Edge Cases to Consider
+### Space Complexity
+- **O(r × c × (max_switches + 1))** for the fixed-digit grid
 
-1. **No valid path**: Return `""` (e.g., D is surrounded by 'X' or wrong mode cells)
-2. **S and D adjacent with no mode cells**: No valid path, return `""`
-3. **All modes blocked**: No mode can reach destination, return `""`
-4. **Tie in time, different costs**: Choose the cheaper option (correctly implemented)
-5. **Multiple paths with same mode**: BFS finds shortest, which gives minimum time
-6. **Grid with only S and D**: No mode cells means no valid path, return `""`
-7. **Single mode cell between S and D**: Path length of 1, cost = 1 × times[mode]
+<!-- darkinterview-footer -->
+---
 
-## Key Insights
-
-- **Base problem**: Candidate should recognize this as a graph traversal problem (BFS)
-- **Optimization**: Key insight is to run single-pass BFS where each cell is visited exactly once by its designated mode, reducing complexity from O(k × r × c) to O(r × c)
-- **Common mistakes**:
-  - Incorrectly counting S or D cells in the cost calculation
-  - Using Dijkstra instead of BFS for the base problem (overkill)
-  - Not handling tie-breaking (minimum time, then minimum cost)
-- **Follow-up concepts**:
-  - Understanding of Dijkstra's algorithm
-  - State space design with mode switching
-  - Ability to extend solutions to more complex scenarios
-- **Important**: Use BFS for base problem (uniform cost per step within same mode). Only use Dijkstra/priority queue when switching is allowed (non-uniform costs).
+*This question is free on DarkInterview. [Practice it in the browser](https://darkinterview.com/collections/databricks/questions/244fe131-a83a-44d4-b49c-e68985115fee), and browse the full, regularly updated [Databricks question bank](https://darkinterview.com/collections/databricks).*

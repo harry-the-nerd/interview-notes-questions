@@ -603,3 +603,8 @@ Options:
 - Add timeout parameter to `begin()`
 - Background thread to abort long-running transactions
 - Resource cleanup on timeout
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Rippling question bank](https://darkinterview.com/collections/rippling) on DarkInterview.*

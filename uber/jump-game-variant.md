@@ -193,3 +193,8 @@ For the interview, this is typically accepted because the set of valid special p
 - How sieve preprocessing works and why it is appropriate here
 - How to extend the recurrence if the interviewer adds more jump types
 - Whether the `O(n * k)` transition can be optimized further for very large `n`
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Uber question bank](https://darkinterview.com/collections/uber) on DarkInterview.*

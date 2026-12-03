@@ -495,3 +495,8 @@ def calculate_product_cost(quantity: int, tiers: List[TierCost]) -> int:
 - Sort the tiers before processing: `sorted(tiers, key=lambda t: t["minQuantity"])`
 - Add validation to detect overlapping or invalid tier ranges
 - Time complexity increases slightly due to sorting: O(t log t) per product
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Stripe question bank](https://darkinterview.com/collections/stripe) on DarkInterview.*

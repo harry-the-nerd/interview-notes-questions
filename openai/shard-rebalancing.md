@@ -246,3 +246,8 @@ class Shards:
 - For each shard, sweeping the already-kept intervals costs up to `O(n log n)` in this reference version
 - Total: `O(n^2 log n)` time
 - Extra space: `O(n)`
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [OpenAI question bank](https://darkinterview.com/collections/openai) on DarkInterview.*

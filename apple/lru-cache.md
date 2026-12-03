@@ -211,3 +211,8 @@ cache.put(2, 2)
 assert cache.get(1) == -1
 assert cache.get(2) == 2
 ```
+
+<!-- darkinterview-footer -->
+---
+
+*This question is free on DarkInterview. [Practice it in the browser](https://darkinterview.com/collections/apple/questions/ca21a716-a53a-43b7-a776-e0629fae10ad), and browse the full, regularly updated [Apple question bank](https://darkinterview.com/collections/apple).*

@@ -410,3 +410,8 @@ if __name__ == "__main__":
 3. **`binding()`**: Recursively matches function parameters with actual parameters, populating the binding map and validating types
 4. **`replace_invocation_arguments()`**: Substitutes all generic types in the return type with their concrete bindings
 5. **Tuple length validation**: The solution includes a check to ensure tuple lengths match during binding (this is an important edge case)
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [OpenAI question bank](https://darkinterview.com/collections/openai) on DarkInterview.*

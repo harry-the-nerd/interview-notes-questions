@@ -296,3 +296,8 @@ The following questions are for verbal discussion. The interviewer does not expe
   - Storage cost vs computation cost
   - False positives vs false negatives
   - When to fetch vs when to skip
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Anthropic question bank](https://darkinterview.com/collections/anthropic) on DarkInterview.*

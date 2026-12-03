@@ -364,3 +364,8 @@ def process_with_regex(stream, stop_words):
 - **LeetCode 438**: Find All Anagrams in a String (character window)
 - **Text Streaming Processing**: Log file parsing, real-time text analysis
 - **Tokenization**: Breaking text into words/sentences with delimiters
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Perplexity question bank](https://darkinterview.com/collections/perplexity) on DarkInterview.*

@@ -674,3 +674,8 @@ class AutoExpireCache:
 | Min-heap           | O(log N) | O(1) | O(N)          | Yes           |
 | LRU (OrderedDict)  | O(1)     | O(1) | O(capacity)   | Yes           |
 | LRU (manual)       | O(1)     | O(1) | O(capacity)   | Yes           |
+
+<!-- darkinterview-footer -->
+---
+
+*This question is free on DarkInterview. [Practice it in the browser](https://darkinterview.com/collections/netflix/questions/ef32a27f-b05a-4e44-a838-1bfd7979ccaf), and browse the full, regularly updated [Netflix question bank](https://darkinterview.com/collections/netflix).*

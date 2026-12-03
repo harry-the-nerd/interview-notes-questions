@@ -196,3 +196,8 @@ Let:
    - Use fine-grained locks per node or read-write locks for higher read concurrency.
 4. **How would you persist this to disk?**
    - Add snapshot + write-ahead-log so the in-memory tree can be reconstructed.
+
+<!-- darkinterview-footer -->
+---
+
+*Browse the full, regularly updated [Snowflake question bank](https://darkinterview.com/collections/snowflake) on DarkInterview.*
