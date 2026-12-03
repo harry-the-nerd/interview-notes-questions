@@ -10,7 +10,7 @@ OpenAI's interviews are not just "grind LeetCode and hope for the best." They te
 
 This guide summarizes the OpenAI interview process, what interviewers look for, and how to prepare in a focused way. Whether you're targeting a software engineering role or an ML-focused position, understanding OpenAI's unique interview style is crucial for success.
 
-**Looking for real OpenAI interview questions?** We've curated an up-to-date collection of verified questions at [darkinterview.com](https://darkinterview.com/companies/openai), sourced from recent candidates and updated regularly. Practice with the same questions you'll actually see in your interviews.
+**Looking for real OpenAI interview questions?** We've curated an up-to-date collection of verified questions at [darkinterview.com](https://darkinterview.com/collections/openai), sourced from recent candidates and updated regularly. Practice with the same questions you'll actually see in your interviews.
 
 ---
 
@@ -200,7 +200,7 @@ Instead of studying 1,000+ random problems, focus on:
 
 ### Why Our Question Bank Works
 
-At [darkinterview.com](https://darkinterview.com/companies/openai), we've built a comprehensive, continuously-updated collection of **real OpenAI interview questions**:
+At [darkinterview.com](https://darkinterview.com/collections/openai), we've built a comprehensive, continuously-updated collection of **real OpenAI interview questions**:
 
 - **Verified questions** across coding, system design and ML design rounds
 - **Sourced from recent candidates** – questions reported in the last 6 months
