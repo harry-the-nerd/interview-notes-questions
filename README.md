@@ -12,35 +12,37 @@ This repository contains **interview questions and scaffold code** used on [dark
 
 ## 🏢 Companies Covered
 
-Find interview questions from these top tech companies:
+Find interview questions from these top tech companies. Each company folder opens with an index of every question candidates have reported for that company, grouped by interview round and question type, with the most recently reported ones on top:
 
-| Company | Interview Types | Questions in This Repo |
-| ------- | --------------- | ---------------------- |
-| **OpenAI** | Coding, System Design, ML Coding, ML System Design | [Infection Spread Simulation](./openai/infection-spread-grid.md)<br>[Shard Rebalancing](./openai/shard-rebalancing.md)<br>[Toy Language Type System](./openai/toy-language-type-system.md)<br>[Interview Guide](./openai/INTERVIEW_GUIDE.md) |
-| **Anthropic** | Coding, System Design | [Batch Image Processor](./anthropic/batch-image-processor.md)<br>[Employee Management System (Online Assessment)](./anthropic/employee-management-system-oa.md)<br>[Web Crawler](./anthropic/web-crawler.md) |
-| **Databricks** | Coding, System Design, System Programming, ML System Design | [Find Optimal Commute](./databricks/find-optimal-commute.md) |
-| **Perplexity** | Coding, System Design | [In-Memory Unix File System](./perplexity/in-memory-unix-file-system.md)<br>[Stream Processing with Stop Words](./perplexity/stream-stop-word-processing.md)<br>[Todo List (Official Practice Exercise)](./perplexity/todo-list-ood.md) |
-| **Stripe** | Coding, Integration, Debug, System Design | [Payment Invoice Reconciliation](./stripe/payment-invoice-reconciliation.md)<br>[Shipping Cost Calculator](./stripe/shipping-cost-calculator.md) |
-| **Rippling** | Coding, System Design | [Delivery Billing System](./rippling/delivery-billing-system.md)<br>[In-Memory Key-Value Store with Transactions](./rippling/in-memory-kv-store.md) |
-| **xAI** | Coding, System Design | [Data Parallel & FSDP Matrix Multiplication](./xai/data-parallel-fsdp-matrix-multiplication.md)<br>[Weighted LRU Cache](./xai/weighted-lru-cache.md) |
-| **Netflix** | Coding, System Design, ML System Design, Problem Solving | [Auto-Expire Cache](./netflix/auto-expire-cache.md)<br>[Contains Duplicate II](./netflix/contains-duplicate-ii.md)<br>[Contains Duplicate III](./netflix/contains-duplicate-iii.md)<br>[Contains Duplicate](./netflix/contains-duplicate.md)<br>[Parallel Courses](./netflix/parallel-courses.md) |
-| **Coinbase** | Coding, System Design | [Crypto Order System](./coinbase/crypto-order-system.md)<br>[Query Pagination](./coinbase/query-pagination.md) |
-| **Snowflake** | Coding, System Design | [Design In-Memory File System](./snowflake/design-in-memory-file-system.md)<br>[Tree Levels After Node Deletions II](./snowflake/tree-levels-after-node-deletions-ii.md) |
-| **Reddit** | Coding, System Design, ML System Design | [Moderator List Hierarchy](./reddit/moderator-list-hierarchy.md)<br>[Tennis Score Game](./reddit/tennis-score-game.md) |
-| **Uber** | Coding, System Design, ML Coding | [Jump Game Variant](./uber/jump-game-variant.md)<br>[Minimum Reversal](./uber/minimum-reversal.md) |
-| **Apple** | Coding, System Design, ML Coding, ML System Design | [LRU Cache](./apple/lru-cache.md) |
-| **Roblox** | Coding, System Design, ML System Design | [Sliding-Window Rate Limiter](./roblox/sliding-window-rate-limiter.md) |
-| **Datadog** | Coding, System Design, ML System Design | [Log and Query Matching](./datadog/log-and-query-matching.md) |
-| **DoorDash** | System Design, Code Craft, AI Code Craft, ML System Design | [Dasher Pay](./doordash/dasher-pay.md) |
-| **Google** | Coding, System Design, ML System Design | [Meeting Rooms and Minimum Fleet Assignment](./google/meeting-rooms-and-fleet-assignment.md) |
-| **Harvey** | Coding, System Design | [Citation Highlighting](./harvey/citation-highlighting.md) |
-| **Meta** | Coding, System Design, ML System Design, ML Coding | [Minimum Remove to Make Valid Parentheses](./meta/minimum-remove-to-make-valid-parentheses.md) |
-| **Palantir** | Coding, System Design | [Code Review Round: City Roads Graph](./palantir/code-review-city-roads-graph.md) |
-| **Pinterest** | Coding, System Design, ML System Design, ML Coding | [Escape Room](./pinterest/escape-room.md) |
-| **Ramp** | Coding, System Design | [URL Maze Graph Traversal](./ramp/url-maze-graph-traversal.md) |
-| **Robinhood** | Coding, System Design | [Service Dependency Load Factor / Course Schedule Graph](./robinhood/service-dependency-load-factor.md) |
-| **Sierra** | Coding | [Conversation History](./sierra/conversation-history.md) |
-| **Snapchat** | Coding, System Design, ML System Design | [Course Schedule](./snapchat/course-schedule.md) |
+<!-- company-table:start -->
+| Company | All Reported Questions | Interview Types | Free in This Repo |
+| ------- | ---------------------- | --------------- | ----------------- |
+| **[OpenAI](./openai/README.md)** | [66 questions](./openai/README.md) | Coding, System Design, ML Coding, ML System Design, Probability/Statistics | [Infection Spread Simulation](./openai/infection-spread-grid.md)<br>[Shard Rebalancing](./openai/shard-rebalancing.md)<br>[Toy Language Type System](./openai/toy-language-type-system.md)<br>[OpenAI Interview Guide](./openai/INTERVIEW_GUIDE.md) |
+| **[Anthropic](./anthropic/README.md)** | [25 questions](./anthropic/README.md) | Coding, System Design, Behavioral | [Batch Image Processor](./anthropic/batch-image-processor.md)<br>[Employee Management System (Online Assessment)](./anthropic/employee-management-system-oa.md)<br>[Web Crawler](./anthropic/web-crawler.md) |
+| **[Databricks](./databricks/README.md)** | [32 questions](./databricks/README.md) | Coding, System Design, System Programming, ML System Design, ML Coding | [Find Optimal Commute](./databricks/find-optimal-commute.md) |
+| **[Perplexity](./perplexity/README.md)** | [12 questions](./perplexity/README.md) | Coding, System Design, ML Coding | [Todo List (Official Practice Exercise)](./perplexity/todo-list-ood.md)<br>[In-Memory Unix File System](./perplexity/in-memory-unix-file-system.md)<br>[Stream Processing with Stop Words](./perplexity/stream-stop-word-processing.md) |
+| **[Stripe](./stripe/README.md)** | [40 questions](./stripe/README.md) | Coding, Debug, Integration, System Design, ML System Design | [Payment Invoice Reconciliation](./stripe/payment-invoice-reconciliation.md)<br>[Shipping Cost Calculator](./stripe/shipping-cost-calculator.md) |
+| **[Rippling](./rippling/README.md)** | [16 questions](./rippling/README.md) | Coding, System Design | [Delivery Billing System](./rippling/delivery-billing-system.md)<br>[In-Memory Key-Value Store with Transactions](./rippling/in-memory-kv-store.md) |
+| **[xAI](./xai/README.md)** | [11 questions](./xai/README.md) | Coding, System Design, ML Coding | [Data Parallel & FSDP Matrix Multiplication](./xai/data-parallel-fsdp-matrix-multiplication.md)<br>[Weighted LRU Cache](./xai/weighted-lru-cache.md) |
+| **[Netflix](./netflix/README.md)** | [35 questions](./netflix/README.md) | Coding, System Design, ML System Design, Problem Solving, Data Modeling | [Auto-Expire Cache](./netflix/auto-expire-cache.md)<br>[Parallel Courses](./netflix/parallel-courses.md)<br>[Contains Duplicate](./netflix/contains-duplicate.md)<br>[Contains Duplicate II](./netflix/contains-duplicate-ii.md)<br>[Contains Duplicate III](./netflix/contains-duplicate-iii.md) |
+| **[Coinbase](./coinbase/README.md)** | [17 questions](./coinbase/README.md) | Coding, System Design | [Query Pagination](./coinbase/query-pagination.md)<br>[Crypto Order System](./coinbase/crypto-order-system.md) |
+| **[Snowflake](./snowflake/README.md)** | [56 questions](./snowflake/README.md) | Coding, System Design, ML System Design | [Tree Levels After Node Deletions II](./snowflake/tree-levels-after-node-deletions-ii.md)<br>[Design In-Memory File System](./snowflake/design-in-memory-file-system.md) |
+| **[Reddit](./reddit/README.md)** | [21 questions](./reddit/README.md) | Coding, System Design, ML System Design, ML Coding, ML Fundamentals | [Tennis Score Game](./reddit/tennis-score-game.md)<br>[Moderator List Hierarchy](./reddit/moderator-list-hierarchy.md) |
+| **[Uber](./uber/README.md)** | [60 questions](./uber/README.md) | Coding, System Design, ML Coding, ML System Design | [Minimum Reversal](./uber/minimum-reversal.md)<br>[Jump Game Variant](./uber/jump-game-variant.md) |
+| **[Apple](./apple/README.md)** | [75 questions](./apple/README.md) | Coding, System Design, ML Coding, ML System Design | [LRU Cache](./apple/lru-cache.md) |
+| **[Roblox](./roblox/README.md)** | [32 questions](./roblox/README.md) | Coding, System Design, ML System Design | [Sliding-Window Rate Limiter](./roblox/sliding-window-rate-limiter.md) |
+| **[Datadog](./datadog/README.md)** | [17 questions](./datadog/README.md) | Coding, System Design, ML System Design | [Log and Query Matching](./datadog/log-and-query-matching.md) |
+| **[DoorDash](./doordash/README.md)** | [16 questions](./doordash/README.md) | System Design, AI Code Craft, Code Craft, Debugging, ML System Design | [Dasher Pay](./doordash/dasher-pay.md) |
+| **[Google](./google/README.md)** | [74 questions](./google/README.md) | Coding, System Design, ML System Design | [Meeting Rooms and Minimum Fleet Assignment](./google/meeting-rooms-and-fleet-assignment.md) |
+| **[Harvey AI](./harvey/README.md)** | [12 questions](./harvey/README.md) | Coding, System Design, ML Coding, ML System Design | [Citation Highlighting](./harvey/citation-highlighting.md) |
+| **[Meta](./meta/README.md)** | [89 questions](./meta/README.md) | Coding, System Design, ML System Design, ML Coding, Other | [Minimum Remove to Make Valid Parentheses](./meta/minimum-remove-to-make-valid-parentheses.md) |
+| **[Palantir](./palantir/README.md)** | [10 questions](./palantir/README.md) | Coding, System Design | [Code Review Round: City Roads Graph](./palantir/code-review-city-roads-graph.md) |
+| **[Pinterest](./pinterest/README.md)** | [44 questions](./pinterest/README.md) | Coding, System Design, ML System Design, ML Coding | [Escape Room](./pinterest/escape-room.md) |
+| **[Ramp](./ramp/README.md)** | [13 questions](./ramp/README.md) | Coding, System Design | [URL Maze Graph Traversal](./ramp/url-maze-graph-traversal.md) |
+| **[Robinhood](./robinhood/README.md)** | [17 questions](./robinhood/README.md) | Coding, System Design | [Service Dependency Load Factor / Course Schedule Graph](./robinhood/service-dependency-load-factor.md) |
+| **[Sierra AI](./sierra/README.md)** | [6 questions](./sierra/README.md) | Coding, System Design | [Conversation History](./sierra/conversation-history.md) |
+| **[Snapchat](./snapchat/README.md)** | [18 questions](./snapchat/README.md) | Coding, System Design, ML System Design | [Course Schedule](./snapchat/course-schedule.md) |
+<!-- company-table:end -->
 
 ## 📚 Interview Guides
 
@@ -52,79 +54,106 @@ Find interview questions from these top tech companies:
 
 ## 📂 Repository Structure
 
+<!-- repo-tree:start -->
 ```
 ├── guides/                 # Interview preparation guides
 │   └── ai-coding-interview-guide.md
 ├── openai/                 # OpenAI interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── INTERVIEW_GUIDE.md
 │   ├── infection-spread-grid.md
 │   ├── shard-rebalancing.md
 │   └── toy-language-type-system.md
 ├── anthropic/              # Anthropic interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── batch-image-processor.md
 │   ├── employee-management-system-oa.md
 │   └── web-crawler.md
 ├── databricks/             # Databricks interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── find-optimal-commute.md
 ├── perplexity/             # Perplexity interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── in-memory-unix-file-system.md
 │   ├── stream-stop-word-processing.md
 │   └── todo-list-ood.md
 ├── stripe/                 # Stripe interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── payment-invoice-reconciliation.md
 │   └── shipping-cost-calculator.md
 ├── rippling/               # Rippling interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── delivery-billing-system.md
 │   └── in-memory-kv-store.md
 ├── xai/                    # xAI interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── data-parallel-fsdp-matrix-multiplication.md
 │   └── weighted-lru-cache.md
 ├── netflix/                # Netflix interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── auto-expire-cache.md
 │   ├── contains-duplicate-ii.md
 │   ├── contains-duplicate-iii.md
 │   ├── contains-duplicate.md
 │   └── parallel-courses.md
 ├── coinbase/               # Coinbase interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── crypto-order-system.md
 │   └── query-pagination.md
 ├── snowflake/              # Snowflake interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── design-in-memory-file-system.md
 │   └── tree-levels-after-node-deletions-ii.md
 ├── reddit/                 # Reddit interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── moderator-list-hierarchy.md
 │   └── tennis-score-game.md
 ├── uber/                   # Uber interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   ├── jump-game-variant.md
 │   └── minimum-reversal.md
 ├── apple/                  # Apple interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── lru-cache.md
 ├── roblox/                 # Roblox interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── sliding-window-rate-limiter.md
 ├── datadog/                # Datadog interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── log-and-query-matching.md
 ├── doordash/               # DoorDash interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── dasher-pay.md
 ├── google/                 # Google interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── meeting-rooms-and-fleet-assignment.md
-├── harvey/                 # Harvey interview questions
+├── harvey/                 # Harvey AI interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── citation-highlighting.md
 ├── meta/                   # Meta interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── minimum-remove-to-make-valid-parentheses.md
 ├── palantir/               # Palantir interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── code-review-city-roads-graph.md
 ├── pinterest/              # Pinterest interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── escape-room.md
 ├── ramp/                   # Ramp interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── url-maze-graph-traversal.md
 ├── robinhood/              # Robinhood interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── service-dependency-load-factor.md
-├── sierra/                 # Sierra interview questions
+├── sierra/                 # Sierra AI interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── conversation-history.md
 ├── snapchat/               # Snapchat interview questions
+│   ├── README.md           # Every reported question, by round and type
 │   └── course-schedule.md
 └── ...                     # More companies coming soon!
 ```
+<!-- repo-tree:end -->
 
 ## 🎯 How to Use This Repository
 
