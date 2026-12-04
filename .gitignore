@@ -1,5 +1,6 @@
 # OS generated files
 .DS_Store
 
-# Claude Code
+# AI agent instructions
 CLAUDE.md
+AGENTS.md
