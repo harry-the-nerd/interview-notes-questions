@@ -42,11 +42,19 @@ Find interview questions from these top tech companies:
 | **Sierra** | Coding | [Conversation History](./sierra/conversation-history.md) |
 | **Snapchat** | Coding, System Design, ML System Design | [Course Schedule](./snapchat/course-schedule.md) |
 
-**Keywords**: OpenAI interview questions, Anthropic interview questions, Databricks interview questions, Perplexity interview questions, Stripe interview questions, Rippling interview questions, xAI interview questions, Netflix interview questions, Coinbase interview questions, Snowflake interview questions, Reddit interview questions, Uber interview questions, Apple interview questions, Roblox interview questions, Datadog interview questions, DoorDash interview questions, Google interview questions, Harvey interview questions, Meta interview questions, Palantir interview questions, Pinterest interview questions, Ramp interview questions, Robinhood interview questions, Sierra interview questions, Snapchat interview questions, tech interview preparation, software engineer interview, coding interview, system design interview, machine learning interview
+## 📚 Interview Guides
+
+| Guide | What It Covers |
+| ----- | -------------- |
+| [How to Prepare for an AI Coding Interview](./guides/ai-coding-interview-guide.md) | What AI Coding rounds evaluate (judgement, understanding, production reasoning), the interview format, and how to practice |
+
+**Keywords**: AI Coding interview, OpenAI interview questions, Anthropic interview questions, Databricks interview questions, Perplexity interview questions, Stripe interview questions, Rippling interview questions, xAI interview questions, Netflix interview questions, Coinbase interview questions, Snowflake interview questions, Reddit interview questions, Uber interview questions, Apple interview questions, Roblox interview questions, Datadog interview questions, DoorDash interview questions, Google interview questions, Harvey interview questions, Meta interview questions, Palantir interview questions, Pinterest interview questions, Ramp interview questions, Robinhood interview questions, Sierra interview questions, Snapchat interview questions, tech interview preparation, software engineer interview, coding interview, system design interview, machine learning interview
 
 ## 📂 Repository Structure
 
 ```
+├── guides/                 # Interview preparation guides
+│   └── ai-coding-interview-guide.md
 ├── openai/                 # OpenAI interview questions
 │   ├── INTERVIEW_GUIDE.md
 │   ├── infection-spread-grid.md

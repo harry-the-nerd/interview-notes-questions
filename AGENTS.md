@@ -14,6 +14,8 @@ This is a documentation-only repository for [darkinterview.com](https://darkinte
 
 Interview questions are organized by company, one directory per company slug on darkinterview.com (`openai/`, `anthropic/`, `meta/`, ...). `README.md` lists every company and question file in its "Companies Covered" table and "Repository Structure" tree; update both when adding a question or company.
 
+`guides/` holds general preparation guides mirrored from darkinterview.com's free learning content (for example the AI Coding interview guide from `/blog/ai-coding-interview-guide`). `README.md` lists them in its "Interview Guides" table and the structure tree; each guide ends with the same `<!-- darkinterview-footer -->` footer linking to its page on the site.
+
 ## Relationship to darkinterview.com
 
 This repo is a public funnel to darkinterview.com. It mirrors the questions marked free on the site (`is_free`), plus some older questions that were free when added and stay here.
