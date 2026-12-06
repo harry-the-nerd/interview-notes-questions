@@ -2,7 +2,7 @@
 
 # Sierra AI Interview Questions
 
-**6 Sierra AI interview questions** reported by candidates, most recently in Oct 2026: 5 Coding and 1 System Design.
+**6 Sierra AI interview questions** reported by candidates, most recently in Nov 2026: 5 Coding and 1 System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/sierra?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -15,15 +15,15 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Rounds | Last reported |
 | --- | --- | --- | --- |
-| [Conversation History](./conversation-history.md) | Coding | Phone Screen | Oct 2026 |
+| [Conversation History](./conversation-history.md) | Coding | Phone Screen | Nov 2026 |
 
 ## Most recently reported Sierra AI questions
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [Conversation History](./conversation-history.md) · **Free** | Coding | Oct 2026 |
+| [Conversation History](./conversation-history.md) · **Free** | Coding | Nov 2026 |
+| [Customer Service AI Chat System](https://darkinterview.com/collections/sierra/questions/customer-service-ai-chat-system-3529fb06?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Maximum Value in an Array](https://darkinterview.com/collections/sierra/questions/maximum-value-in-an-array-97458b56?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Customer Service AI Chat System](https://darkinterview.com/collections/sierra/questions/customer-service-ai-chat-system-3529fb06?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
 | [Markdown Chunking](https://darkinterview.com/collections/sierra/questions/markdown-chunking-56f9c26b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | May 2026 |
 | [Streams](https://darkinterview.com/collections/sierra/questions/streams-89f4999c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Feb 2026 |
 | [Merge Chunks](https://darkinterview.com/collections/sierra/questions/merge-chunks-871e4a11?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2025 |
@@ -57,7 +57,7 @@ The 6 active questions break down into 5 Coding and 1 System Design.
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Conversation History](./conversation-history.md) · **Free** | Phone Screen | Oct 2026 | Medium Frequency |
+| [Conversation History](./conversation-history.md) · **Free** | Phone Screen | Nov 2026 | High Frequency |
 | [Markdown Chunking](https://darkinterview.com/collections/sierra/questions/markdown-chunking-56f9c26b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | May 2026 |  |
 | [Maximum Value in an Array](https://darkinterview.com/collections/sierra/questions/maximum-value-in-an-array-97458b56?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Oct 2026 |  |
 | [Merge Chunks](https://darkinterview.com/collections/sierra/questions/merge-chunks-871e4a11?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2025 |  |
@@ -65,9 +65,9 @@ The 6 active questions break down into 5 Coding and 1 System Design.
 
 ### System Design · 1 question
 
-| Question | Rounds | Last reported |
-| --- | --- | --- |
-| [Customer Service AI Chat System](https://darkinterview.com/collections/sierra/questions/customer-service-ai-chat-system-3529fb06?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 |
+| Question | Rounds | Last reported | Tag |
+| --- | --- | --- | --- |
+| [Customer Service AI Chat System](https://darkinterview.com/collections/sierra/questions/customer-service-ai-chat-system-3529fb06?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | Medium Frequency |
 
 ---
 
