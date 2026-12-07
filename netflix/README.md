@@ -2,7 +2,7 @@
 
 # Netflix Interview Questions
 
-**35 Netflix interview questions** reported by candidates, most recently in Oct 2026: 22 Coding, 6 System Design, 4 ML System Design, 2 Problem Solving and 1 Data Modeling.
+**35 Netflix interview questions** reported by candidates, most recently in Nov 2026: 22 Coding, 6 System Design, 4 ML System Design, 2 Problem Solving and 1 Data Modeling.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/netflix?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -15,7 +15,7 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Rounds | Last reported |
 | --- | --- | --- | --- |
-| [Auto-Expire Cache](./auto-expire-cache.md) | Coding | Phone Screen, Onsite | Oct 2026 |
+| [Auto-Expire Cache](./auto-expire-cache.md) | Coding | Phone Screen, Onsite | Nov 2026 |
 | [Parallel Courses](./parallel-courses.md) | Coding | Phone Screen | Oct 2026 |
 | [Contains Duplicate](./contains-duplicate.md) | Coding | Phone Screen | Sep 2026 |
 | [Contains Duplicate II](./contains-duplicate-ii.md) | Coding | Phone Screen | Sep 2026 |
@@ -25,16 +25,16 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [Auto-Expire Cache](./auto-expire-cache.md) · **Free** | Coding | Oct 2026 |
+| [Auto-Expire Cache](./auto-expire-cache.md) · **Free** | Coding | Nov 2026 |
+| [Weighted Cache](https://darkinterview.com/collections/netflix/questions/weighted-cache-682fc44e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Design an Ads Frequency Cap System](https://darkinterview.com/collections/netflix/questions/design-an-ads-frequency-cap-system-ed2aff5f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
+| [Ads Demand Platform](https://darkinterview.com/collections/netflix/questions/ads-demand-platform-9cab4f85?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Data Modeling | Nov 2026 |
 | [Tagged Command Undo](https://darkinterview.com/collections/netflix/questions/tagged-command-undo-bc2d2e8f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [Parallel Courses](./parallel-courses.md) · **Free** | Coding | Oct 2026 |
 | [Design a Product Sales Page with Checkout](https://darkinterview.com/collections/netflix/questions/design-a-product-sales-page-with-checkout-63eda3e9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
 | [Chatbot on Top of a Recommendation System](https://darkinterview.com/collections/netflix/questions/chatbot-on-top-of-a-recommendation-system-99ca18e9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Oct 2026 |
 | [Homepage Billboard Rotation](https://darkinterview.com/collections/netflix/questions/homepage-billboard-rotation-b8a38b25?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
 | [Contains Duplicate](./contains-duplicate.md) · **Free** | Coding | Sep 2026 |
-| [Contains Duplicate II](./contains-duplicate-ii.md) · **Free** | Coding | Sep 2026 |
-| [Contains Duplicate III](./contains-duplicate-iii.md) · **Free** | Coding | Sep 2026 |
-| [Parse Custom-Format String with Field and Key Conversion](https://darkinterview.com/collections/netflix/questions/parse-custom-format-string-with-field-and-key-conversion-afc1cf83?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
 
 ## Netflix interview questions by round
 
@@ -53,14 +53,14 @@ Where in the Netflix interview process each question was reported. A question re
 - [Latency Tracker Percentile](https://darkinterview.com/collections/netflix/questions/latency-tracker-percentile-1e018969?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - and 17 more, listed [by type](#netflix-interview-questions-by-type) below with their rounds
 
-### Onsite · 16 questions
+### Onsite · 17 questions
 
 - [Tagged Command Undo](https://darkinterview.com/collections/netflix/questions/tagged-command-undo-bc2d2e8f?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Homepage Billboard Rotation](https://darkinterview.com/collections/netflix/questions/homepage-billboard-rotation-b8a38b25?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Print Each Node's Level and Balanced Status](https://darkinterview.com/collections/netflix/questions/print-each-nodes-level-and-balanced-status-48a7747b?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Nested Map Path Query (JSON Parser)](https://darkinterview.com/collections/netflix/questions/nested-map-path-query-json-parser-022e1448?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Design an Ads Frequency Cap System](https://darkinterview.com/collections/netflix/questions/design-an-ads-frequency-cap-system-ed2aff5f?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 11 more, listed [by type](#netflix-interview-questions-by-type) below with their rounds
+- and 12 more, listed [by type](#netflix-interview-questions-by-type) below with their rounds
 
 ## Netflix interview questions by type
 
@@ -70,7 +70,7 @@ The 35 active questions break down into 22 Coding, 6 System Design, 4 ML System 
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Auto-Expire Cache](./auto-expire-cache.md) · **Free** | Phone Screen, Onsite | Oct 2026 | High Frequency |
+| [Auto-Expire Cache](./auto-expire-cache.md) · **Free** | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Longest Substring Without Repeating Characters](https://darkinterview.com/collections/netflix/questions/longest-substring-without-repeating-characters-68529f0f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | High Frequency |
 | [Tagged Command Undo](https://darkinterview.com/collections/netflix/questions/tagged-command-undo-bc2d2e8f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | High Frequency |
 | [Count Disjoint String Pairs](https://darkinterview.com/collections/netflix/questions/count-disjoint-string-pairs-eab4ffe3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | High Frequency |
@@ -82,7 +82,7 @@ The 35 active questions break down into 22 Coding, 6 System Design, 4 ML System 
 | [Latency Tracker Percentile](https://darkinterview.com/collections/netflix/questions/latency-tracker-percentile-1e018969?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
 | [Parallel Courses](./parallel-courses.md) · **Free** | Phone Screen | Oct 2026 |  |
 | [Print Each Node's Level and Balanced Status](https://darkinterview.com/collections/netflix/questions/print-each-nodes-level-and-balanced-status-48a7747b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
-| [Weighted LRU Cache](https://darkinterview.com/collections/netflix/questions/weighted-lru-cache-682fc44e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
+| [Weighted Cache](https://darkinterview.com/collections/netflix/questions/weighted-cache-682fc44e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | Medium Frequency |
 | [Basic Calculator](https://darkinterview.com/collections/netflix/questions/basic-calculator-f67546a2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 | [Meeting Rooms](https://darkinterview.com/collections/netflix/questions/meeting-rooms-15806d9c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Multi-thread Atomic Counter](https://darkinterview.com/collections/netflix/questions/multi-thread-atomic-counter-ba0c4fd8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
@@ -97,9 +97,9 @@ The 35 active questions break down into 22 Coding, 6 System Design, 4 ML System 
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Design an Ads Frequency Cap System](https://darkinterview.com/collections/netflix/questions/design-an-ads-frequency-cap-system-ed2aff5f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 | High Frequency |
+| [Design an Ads Frequency Cap System](https://darkinterview.com/collections/netflix/questions/design-an-ads-frequency-cap-system-ed2aff5f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | High Frequency |
 | [Ads Audience Targeting System](https://darkinterview.com/collections/netflix/questions/ads-audience-targeting-system-1743bac2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jan 2026 |  |
-| [Design a Product Sales Page with Checkout](https://darkinterview.com/collections/netflix/questions/design-a-product-sales-page-with-checkout-63eda3e9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | New |
+| [Design a Product Sales Page with Checkout](https://darkinterview.com/collections/netflix/questions/design-a-product-sales-page-with-checkout-63eda3e9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
 | [Design an Ad Event Aggregator](https://darkinterview.com/collections/netflix/questions/design-an-ad-event-aggregator-c5cb4646?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
 | [File Backup System](https://darkinterview.com/collections/netflix/questions/file-backup-system-ab779ce7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 | [Global Config Deployment System](https://darkinterview.com/collections/netflix/questions/global-config-deployment-system-463db831?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
@@ -124,7 +124,7 @@ The 35 active questions break down into 22 Coding, 6 System Design, 4 ML System 
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Ads Demand Platform](https://darkinterview.com/collections/netflix/questions/ads-demand-platform-9cab4f85?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 | High Frequency |
+| [Ads Demand Platform](https://darkinterview.com/collections/netflix/questions/ads-demand-platform-9cab4f85?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | High Frequency |
 
 ---
 
