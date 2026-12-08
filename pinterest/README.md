@@ -2,7 +2,7 @@
 
 # Pinterest Interview Questions
 
-**44 Pinterest interview questions** reported by candidates, most recently in Oct 2026: 29 Coding, 9 System Design, 4 ML System Design and 2 ML Coding.
+**47 Pinterest interview questions** reported by candidates, most recently in Dec 2026: 32 Coding, 9 System Design, 4 ML System Design and 2 ML Coding.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/pinterest?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -21,61 +21,61 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [Bus Routes](https://darkinterview.com/collections/pinterest/questions/bus-routes-f76b1c1b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Optimal Account Balancing](https://darkinterview.com/collections/pinterest/questions/optimal-account-balancing-dccc164f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Delete a Subtree in a Parent-Index Forest](https://darkinterview.com/collections/pinterest/questions/delete-a-subtree-in-a-parent-index-forest-dea2605a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Top Trending Pin Tracker](https://darkinterview.com/collections/pinterest/questions/top-trending-pin-tracker-ae4a7056?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Product Catalog / Inventory Bulk Update](https://darkinterview.com/collections/pinterest/questions/product-catalog-inventory-bulk-update-34ba1593?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
-| [Typeahead System](https://darkinterview.com/collections/pinterest/questions/typeahead-system-fe6ec8d6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
-| [Ad Event Tracking and Analytics System](https://darkinterview.com/collections/pinterest/questions/ad-event-tracking-and-analytics-system-08139a5c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
-| [Leaderboard by Category](https://darkinterview.com/collections/pinterest/questions/leaderboard-by-category-d8073680?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
-| [Escape Room](./escape-room.md) · **Free** | Coding | Sep 2026 |
-| [Reconstruct Itinerary](https://darkinterview.com/collections/pinterest/questions/reconstruct-itinerary-f6f209da?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
+| [Nearest Elevator to Pick Up Passenger](https://darkinterview.com/collections/pinterest/questions/nearest-elevator-to-pick-up-passenger-f519bfa5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Count and Say](https://darkinterview.com/collections/pinterest/questions/count-and-say-4dd7dc7b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Target Sum](https://darkinterview.com/collections/pinterest/questions/target-sum-929a1708?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Leaderboard by Category](https://darkinterview.com/collections/pinterest/questions/leaderboard-by-category-d8073680?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
+| [Rate Limiter](https://darkinterview.com/collections/pinterest/questions/rate-limiter-ee176328?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
+| [Bus Routes](https://darkinterview.com/collections/pinterest/questions/bus-routes-f76b1c1b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Violation Records: Count Unique Pins by Policy and Date Range](https://darkinterview.com/collections/pinterest/questions/violation-records-count-unique-pins-by-policy-and-date-range-c3223db6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Sparse Matrix Addition and Multiplication](https://darkinterview.com/collections/pinterest/questions/sparse-matrix-addition-and-multiplication-5229f32f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Recommendation System](https://darkinterview.com/collections/pinterest/questions/recommendation-system-af28b3b9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Nov 2026 |
+| [Unsafe Content Detection](https://darkinterview.com/collections/pinterest/questions/unsafe-content-detection-39b401d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Nov 2026 |
 
 ## Pinterest interview questions by round
 
 Where in the Pinterest interview process each question was reported. A question reported in more than one round is counted in each.
 
-### Phone Screen · 21 questions
+### Phone Screen · 25 questions
 
 - [Generate All Combinations from a Parameter Grid](https://darkinterview.com/collections/pinterest/questions/generate-all-combinations-from-a-parameter-grid-54699fbf?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Append Pins to Shortest Column](https://darkinterview.com/collections/pinterest/questions/append-pins-to-shortest-column-64230aa2?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Experiment Bucket Allocation and Rebalancing](https://darkinterview.com/collections/pinterest/questions/experiment-bucket-allocation-and-rebalancing-e14a77c5?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Implement round() for Non-Negative Numbers](https://darkinterview.com/collections/pinterest/questions/implement-round-for-non-negative-numbers-f2877aca?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Implement Gradient Descent](https://darkinterview.com/collections/pinterest/questions/implement-gradient-descent-07133cce?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 16 more, listed [by type](#pinterest-interview-questions-by-type) below with their rounds
+- [Sparse Matrix Addition and Multiplication](https://darkinterview.com/collections/pinterest/questions/sparse-matrix-addition-and-multiplication-5229f32f?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- and 20 more, listed [by type](#pinterest-interview-questions-by-type) below with their rounds
 
-### Onsite · 38 questions
+### Onsite · 40 questions
 
 - [Expression Add Operators Simplified Variant](https://darkinterview.com/collections/pinterest/questions/expression-add-operators-simplified-variant-67d4cfb7?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Add LRU and LFU Caching to an Existing Codebase](https://darkinterview.com/collections/pinterest/questions/add-lru-and-lfu-caching-to-an-existing-codebase-ad76e2d9?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Convert BST to Doubly Linked List](https://darkinterview.com/collections/pinterest/questions/convert-bst-to-doubly-linked-list-97dc81bb?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Find Minimum Time to Finish All Jobs](https://darkinterview.com/collections/pinterest/questions/find-minimum-time-to-finish-all-jobs-b9380d73?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Is Subsequence](https://darkinterview.com/collections/pinterest/questions/is-subsequence-44592e90?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 33 more, listed [by type](#pinterest-interview-questions-by-type) below with their rounds
+- and 35 more, listed [by type](#pinterest-interview-questions-by-type) below with their rounds
 
 ## Pinterest interview questions by type
 
-The 44 active questions break down into 29 Coding, 9 System Design, 4 ML System Design and 2 ML Coding.
+The 47 active questions break down into 32 Coding, 9 System Design, 4 ML System Design and 2 ML Coding.
 
-### Coding · 29 questions
+### Coding · 32 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
+| [Bus Routes](https://darkinterview.com/collections/pinterest/questions/bus-routes-f76b1c1b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Escape Room](./escape-room.md) · **Free** | Phone Screen, Onsite | Sep 2026 | High Frequency |
-| [Bus Routes](https://darkinterview.com/collections/pinterest/questions/bus-routes-f76b1c1b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Optimal Account Balancing](https://darkinterview.com/collections/pinterest/questions/optimal-account-balancing-dccc164f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Reconstruct Itinerary](https://darkinterview.com/collections/pinterest/questions/reconstruct-itinerary-f6f209da?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | High Frequency |
 | [Expression Add Operators Simplified Variant](https://darkinterview.com/collections/pinterest/questions/expression-add-operators-simplified-variant-67d4cfb7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | High Frequency |
 | [Shortest Way to Form String](https://darkinterview.com/collections/pinterest/questions/shortest-way-to-form-string-b00366fc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | High Frequency |
+| [Violation Records: Count Unique Pins by Policy and Date Range](https://darkinterview.com/collections/pinterest/questions/violation-records-count-unique-pins-by-policy-and-date-range-c3223db6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Add LRU and LFU Caching to an Existing Codebase](https://darkinterview.com/collections/pinterest/questions/add-lru-and-lfu-caching-to-an-existing-codebase-ad76e2d9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | Medium Frequency |
 | [Hierarchical Advertiser Access Control](https://darkinterview.com/collections/pinterest/questions/hierarchical-advertiser-access-control-4070ec0d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | Medium Frequency |
-| [Violation Records: Count Unique Pins by Policy and Date Range](https://darkinterview.com/collections/pinterest/questions/violation-records-count-unique-pins-by-policy-and-date-range-c3223db6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | Medium Frequency |
+| [Nearest Elevator to Pick Up Passenger](https://darkinterview.com/collections/pinterest/questions/nearest-elevator-to-pick-up-passenger-f519bfa5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | Medium Frequency |
 | [Delete a Subtree in a Parent-Index Forest](https://darkinterview.com/collections/pinterest/questions/delete-a-subtree-in-a-parent-index-forest-dea2605a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
 | [Design Search Autocomplete System](https://darkinterview.com/collections/pinterest/questions/design-search-autocomplete-system-3228443f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | Medium Frequency |
 | [Find First Word Containing Prefix](https://darkinterview.com/collections/pinterest/questions/find-first-word-containing-prefix-c772275c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jun 2026 | Medium Frequency |
 | [Generate All Combinations from a Parameter Grid](https://darkinterview.com/collections/pinterest/questions/generate-all-combinations-from-a-parameter-grid-54699fbf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 | Medium Frequency |
-| [Nearest Elevator to Pick Up Passenger](https://darkinterview.com/collections/pinterest/questions/nearest-elevator-to-pick-up-passenger-f519bfa5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | Medium Frequency |
 | [Append Pins to Shortest Column](https://darkinterview.com/collections/pinterest/questions/append-pins-to-shortest-column-64230aa2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
 | [Convert BST to Doubly Linked List](https://darkinterview.com/collections/pinterest/questions/convert-bst-to-doubly-linked-list-97dc81bb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
 | [Find Minimum Time to Finish All Jobs](https://darkinterview.com/collections/pinterest/questions/find-minimum-time-to-finish-all-jobs-b9380d73?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
@@ -85,12 +85,15 @@ The 44 active questions break down into 29 Coding, 9 System Design, 4 ML System 
 | [Put Boxes Into the Warehouse II](https://darkinterview.com/collections/pinterest/questions/put-boxes-into-the-warehouse-ii-afba8130?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
 | [Schema Validator: Validate a Dataset Against a Provided Schema](https://darkinterview.com/collections/pinterest/questions/schema-validator-validate-a-dataset-against-a-provided-schema-83359811?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 | [Split Array Largest Sum](https://darkinterview.com/collections/pinterest/questions/split-array-largest-sum-0af80933?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 |  |
+| [Count and Say](https://darkinterview.com/collections/pinterest/questions/count-and-say-4dd7dc7b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 | [Count Unique Active Pins Over Time](https://darkinterview.com/collections/pinterest/questions/count-unique-active-pins-over-time-1341bd2c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Experiment Bucket Allocation and Rebalancing](https://darkinterview.com/collections/pinterest/questions/experiment-bucket-allocation-and-rebalancing-e14a77c5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Implement round() for Non-Negative Numbers](https://darkinterview.com/collections/pinterest/questions/implement-round-for-non-negative-numbers-f2877aca?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 | [Minimum Number of Increments on Subarrays to Form a Target Array](https://darkinterview.com/collections/pinterest/questions/minimum-number-of-increments-on-subarrays-to-form-a-target-array-ff511cc2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
 | [Minimum Operations to Make Array Equal to Target](https://darkinterview.com/collections/pinterest/questions/minimum-operations-to-make-array-equal-to-target-66bc40a1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
-| [Top Trending Pin Tracker](https://darkinterview.com/collections/pinterest/questions/top-trending-pin-tracker-ae4a7056?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | New |
+| [Sparse Matrix Addition and Multiplication](https://darkinterview.com/collections/pinterest/questions/sparse-matrix-addition-and-multiplication-5229f32f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Target Sum](https://darkinterview.com/collections/pinterest/questions/target-sum-929a1708?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
+| [Top Trending Pin Tracker](https://darkinterview.com/collections/pinterest/questions/top-trending-pin-tracker-ae4a7056?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
 
 ### System Design · 9 questions
 
@@ -98,10 +101,10 @@ The 44 active questions break down into 29 Coding, 9 System Design, 4 ML System 
 | --- | --- | --- | --- |
 | [Product Catalog / Inventory Bulk Update](https://darkinterview.com/collections/pinterest/questions/product-catalog-inventory-bulk-update-34ba1593?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | High Frequency |
 | [Typeahead System](https://darkinterview.com/collections/pinterest/questions/typeahead-system-fe6ec8d6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | High Frequency |
+| [Leaderboard by Category](https://darkinterview.com/collections/pinterest/questions/leaderboard-by-category-d8073680?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | Medium Frequency |
 | [Notification System](https://darkinterview.com/collections/pinterest/questions/notification-system-25173bfe?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | Medium Frequency |
+| [Rate Limiter](https://darkinterview.com/collections/pinterest/questions/rate-limiter-ee176328?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | Medium Frequency |
 | [Ad Event Tracking and Analytics System](https://darkinterview.com/collections/pinterest/questions/ad-event-tracking-and-analytics-system-08139a5c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
-| [Leaderboard by Category](https://darkinterview.com/collections/pinterest/questions/leaderboard-by-category-d8073680?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
-| [Rate Limiter](https://darkinterview.com/collections/pinterest/questions/rate-limiter-ee176328?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jul 2026 |  |
 | [Blob Storage Service (upload/download/delete)](https://darkinterview.com/collections/pinterest/questions/blob-storage-service-upload-download-delete-055c5008?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 | [Merchant Information Updates from External Sources](https://darkinterview.com/collections/pinterest/questions/merchant-information-updates-from-external-sources-20529df2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Web Crawler](https://darkinterview.com/collections/pinterest/questions/web-crawler-9cd59742?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
@@ -110,9 +113,9 @@ The 44 active questions break down into 29 Coding, 9 System Design, 4 ML System 
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Recommendation System](https://darkinterview.com/collections/pinterest/questions/recommendation-system-af28b3b9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jul 2026 | High Frequency |
+| [Recommendation System](https://darkinterview.com/collections/pinterest/questions/recommendation-system-af28b3b9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Unsafe Content Detection](https://darkinterview.com/collections/pinterest/questions/unsafe-content-detection-39b401d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Fraud Detection](https://darkinterview.com/collections/pinterest/questions/fraud-detection-f85324ea?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 | Medium Frequency |
-| [Unsafe Content Detection](https://darkinterview.com/collections/pinterest/questions/unsafe-content-detection-39b401d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 | Medium Frequency |
 | [Ad CTR Prediction](https://darkinterview.com/collections/pinterest/questions/ad-ctr-prediction-b73a2bbe?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
 
 ### ML Coding · 2 questions

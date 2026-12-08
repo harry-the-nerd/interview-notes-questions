@@ -37,7 +37,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Harvey AI](./harvey/README.md)** | [12 questions](./harvey/README.md) | Coding, System Design, ML Coding, ML System Design | [Citation Highlighting](./harvey/citation-highlighting.md) |
 | **[Meta](./meta/README.md)** | [89 questions](./meta/README.md) | Coding, System Design, ML System Design, ML Coding, Other | [Minimum Remove to Make Valid Parentheses](./meta/minimum-remove-to-make-valid-parentheses.md) |
 | **[Palantir](./palantir/README.md)** | [10 questions](./palantir/README.md) | Coding, System Design | [Code Review Round: City Roads Graph](./palantir/code-review-city-roads-graph.md) |
-| **[Pinterest](./pinterest/README.md)** | [44 questions](./pinterest/README.md) | Coding, System Design, ML System Design, ML Coding | [Escape Room](./pinterest/escape-room.md) |
+| **[Pinterest](./pinterest/README.md)** | [47 questions](./pinterest/README.md) | Coding, System Design, ML System Design, ML Coding | [Escape Room](./pinterest/escape-room.md) |
 | **[Ramp](./ramp/README.md)** | [13 questions](./ramp/README.md) | Coding, System Design | [URL Maze Graph Traversal](./ramp/url-maze-graph-traversal.md) |
 | **[Robinhood](./robinhood/README.md)** | [17 questions](./robinhood/README.md) | Coding, System Design | [Service Dependency Load Factor / Course Schedule Graph](./robinhood/service-dependency-load-factor.md) |
 | **[Sierra AI](./sierra/README.md)** | [6 questions](./sierra/README.md) | Coding, System Design | [Conversation History](./sierra/conversation-history.md) |
