@@ -2,7 +2,7 @@
 
 # Datadog Interview Questions
 
-**17 Datadog interview questions** reported by candidates, most recently in Sep 2026: 9 Coding, 5 System Design and 3 ML System Design.
+**17 Datadog interview questions** reported by candidates, most recently in Nov 2026: 9 Coding, 5 System Design and 3 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/datadog?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -15,17 +15,17 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Rounds | Last reported |
 | --- | --- | --- | --- |
-| [Log and Query Matching](./log-and-query-matching.md) | Coding | Phone Screen, Onsite | Sep 2026 |
+| [Log and Query Matching](./log-and-query-matching.md) | Coding | Phone Screen, Onsite | Nov 2026 |
 
 ## Most recently reported Datadog questions
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [Log and Query Matching](./log-and-query-matching.md) · **Free** | Coding | Sep 2026 |
-| [Snowflake Query Client](https://darkinterview.com/collections/datadog/questions/snowflake-query-client-2f0bb8c0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Jul 2026 |
+| [Log and Query Matching](./log-and-query-matching.md) · **Free** | Coding | Nov 2026 |
+| [Snowflake Query Client](https://darkinterview.com/collections/datadog/questions/snowflake-query-client-2f0bb8c0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Mint](https://darkinterview.com/collections/datadog/questions/mint-2f93d421?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Delete a Filesystem Tree With Constrained APIs](https://darkinterview.com/collections/datadog/questions/delete-a-filesystem-tree-with-constrained-apis-abdcf8e2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Jul 2026 |
 | [LLM Agent for Jira Tickets to PRs](https://darkinterview.com/collections/datadog/questions/llm-agent-for-jira-tickets-to-prs-f98d0d6b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Jun 2026 |
-| [Mint](https://darkinterview.com/collections/datadog/questions/mint-2f93d421?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Apr 2026 |
 | [Find Matching Photo in a Stream](https://darkinterview.com/collections/datadog/questions/find-matching-photo-in-a-stream-7de8dd3e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Apr 2026 |
 | [Real-Time Latency Anomaly Detection and Alerting](https://darkinterview.com/collections/datadog/questions/real-time-latency-anomaly-detection-and-alerting-f2f61011?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Apr 2026 |
 | [Large-Scale Ordinary Least Squares Under Memory Constraints](https://darkinterview.com/collections/datadog/questions/large-scale-ordinary-least-squares-under-memory-constraints-a1761bca?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Apr 2026 |
@@ -49,8 +49,8 @@ Where in the Datadog interview process each question was reported. A question re
 
 - [Prefix Store: Print Strings Matching a Stored Prefix](https://darkinterview.com/collections/datadog/questions/prefix-store-print-strings-matching-a-stored-prefix-74c19571?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Build a Metrics Table in a Pre-Configured React Project](https://darkinterview.com/collections/datadog/questions/build-a-metrics-table-in-a-pre-configured-react-project-14c808a1?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Design YouTube](https://darkinterview.com/collections/datadog/questions/design-youtube-887f7538?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Find Matching Photo in a Stream](https://darkinterview.com/collections/datadog/questions/find-matching-photo-in-a-stream-7de8dd3e?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [Design YouTube](https://darkinterview.com/collections/datadog/questions/design-youtube-887f7538?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Alarm Portal](https://darkinterview.com/collections/datadog/questions/alarm-portal-8e9baa38?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - and 7 more, listed [by type](#datadog-interview-questions-by-type) below with their rounds
 
@@ -62,8 +62,8 @@ The 17 active questions break down into 9 Coding, 5 System Design and 3 ML Syste
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Log and Query Matching](./log-and-query-matching.md) · **Free** | Phone Screen, Onsite | Sep 2026 | High Frequency |
-| [Snowflake Query Client](https://darkinterview.com/collections/datadog/questions/snowflake-query-client-2f0bb8c0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 | High Frequency |
+| [Log and Query Matching](./log-and-query-matching.md) · **Free** | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Snowflake Query Client](https://darkinterview.com/collections/datadog/questions/snowflake-query-client-2f0bb8c0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Buffered File Writer](https://darkinterview.com/collections/datadog/questions/buffered-file-writer-d6d89bfe?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2025 | Medium Frequency |
 | [Sliding Window Sum Over Tagged Log Entries](https://darkinterview.com/collections/datadog/questions/sliding-window-sum-over-tagged-log-entries-81199158?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Mar 2026 |  |
 | [Bucket Count](https://darkinterview.com/collections/datadog/questions/bucket-count-adc4adc1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
@@ -74,13 +74,13 @@ The 17 active questions break down into 9 Coding, 5 System Design and 3 ML Syste
 
 ### System Design · 5 questions
 
-| Question | Rounds | Last reported |
-| --- | --- | --- |
-| [Mint](https://darkinterview.com/collections/datadog/questions/mint-2f93d421?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 |
-| [Design YouTube](https://darkinterview.com/collections/datadog/questions/design-youtube-887f7538?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |
-| [Find Matching Photo in a Stream](https://darkinterview.com/collections/datadog/questions/find-matching-photo-in-a-stream-7de8dd3e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |
-| [Alarm Portal](https://darkinterview.com/collections/datadog/questions/alarm-portal-8e9baa38?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2025 |
-| [Ticket Discount Notification System](https://darkinterview.com/collections/datadog/questions/ticket-discount-notification-system-f8c51077?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2025 |
+| Question | Rounds | Last reported | Tag |
+| --- | --- | --- | --- |
+| [Mint](https://darkinterview.com/collections/datadog/questions/mint-2f93d421?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | Medium Frequency |
+| [Find Matching Photo in a Stream](https://darkinterview.com/collections/datadog/questions/find-matching-photo-in-a-stream-7de8dd3e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |  |
+| [Design YouTube](https://darkinterview.com/collections/datadog/questions/design-youtube-887f7538?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
+| [Alarm Portal](https://darkinterview.com/collections/datadog/questions/alarm-portal-8e9baa38?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2025 |  |
+| [Ticket Discount Notification System](https://darkinterview.com/collections/datadog/questions/ticket-discount-notification-system-f8c51077?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2025 |  |
 
 ### ML System Design · 3 questions
 
