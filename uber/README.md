@@ -2,7 +2,7 @@
 
 # Uber Interview Questions
 
-**60 Uber interview questions** reported by candidates, most recently in Dec 2026: 51 Coding, 6 System Design, 2 ML Coding and 1 ML System Design.
+**62 Uber interview questions** reported by candidates, most recently in Dec 2026: 52 Coding, 6 System Design, 2 ML Coding and 2 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/uber?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -22,16 +22,16 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Reported |
 | --- | --- | --- |
+| [Robots Matching Blocker Distances](https://darkinterview.com/collections/uber/questions/robots-matching-blocker-distances-206f5de4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://darkinterview.com/collections/uber/questions/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit-b43c6886?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
 | [Construct Quad Tree](https://darkinterview.com/collections/uber/questions/construct-quad-tree-e964c0db?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
-| [Robots Matching Blocker Distances](https://darkinterview.com/collections/uber/questions/robots-matching-blocker-distances-206f5de4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
+| [Count Distinct Travelers per City Triplet](https://darkinterview.com/collections/uber/questions/count-distinct-travelers-per-city-triplet-71bc06c3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Predict Trip Duration for Ride-Hailing](https://darkinterview.com/collections/uber/questions/predict-trip-duration-for-ride-hailing-204db194?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Dec 2026 |
 | [Design Parking Lot (OOD)](https://darkinterview.com/collections/uber/questions/design-parking-lot-ood-ce46b3eb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [Meeting Rooms](https://darkinterview.com/collections/uber/questions/meeting-rooms-1d2046fb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [Strictly Convex Function Minimum](https://darkinterview.com/collections/uber/questions/strictly-convex-function-minimum-ba035476?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [First Unique Number](https://darkinterview.com/collections/uber/questions/first-unique-number-ea68350f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
 | [Number of Islands I](https://darkinterview.com/collections/uber/questions/number-of-islands-i-fa695cb1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
-| [Number of Islands II](https://darkinterview.com/collections/uber/questions/number-of-islands-ii-01ba3d7f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
-| [Squares of a Sorted Array](https://darkinterview.com/collections/uber/questions/squares-of-a-sorted-array-245d2978?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
-| [Robot Grid Path with Charging and Lexicographic Optimization](https://darkinterview.com/collections/uber/questions/robot-grid-path-with-charging-and-lexicographic-optimization-564b0154?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
 
 ## Uber interview questions by round
 
@@ -55,37 +55,37 @@ Where in the Uber interview process each question was reported. A question repor
 - [Best Currency Conversion Rate](https://darkinterview.com/collections/uber/questions/best-currency-conversion-rate-4f7b9557?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - and 32 more, listed [by type](#uber-interview-questions-by-type) below with their rounds
 
-### Onsite · 41 questions
+### Onsite · 43 questions
 
 - [Number of Islands II](https://darkinterview.com/collections/uber/questions/number-of-islands-ii-01ba3d7f?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Letter Combinations of a Phone Number](https://darkinterview.com/collections/uber/questions/letter-combinations-of-a-phone-number-3d4f36cb?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [My Calendar I](https://darkinterview.com/collections/uber/questions/my-calendar-i-b3bc9c45?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Zero Array Transformation](https://darkinterview.com/collections/uber/questions/zero-array-transformation-9a5e532c?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Merge Step Functions of (timestamp, value) Pairs](https://darkinterview.com/collections/uber/questions/merge-step-functions-of-timestamp-value-pairs-6c908721?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 36 more, listed [by type](#uber-interview-questions-by-type) below with their rounds
+- and 38 more, listed [by type](#uber-interview-questions-by-type) below with their rounds
 
 ## Uber interview questions by type
 
-The 60 active questions break down into 51 Coding, 6 System Design, 2 ML Coding and 1 ML System Design.
+The 62 active questions break down into 52 Coding, 6 System Design, 2 ML Coding and 2 ML System Design.
 
-### Coding · 51 questions
+### Coding · 52 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
 | [Minimum Reversal](./minimum-reversal.md) · **Free** | Online Assessment | May 2026 | High Frequency |
 | [Reorder Routes to Make All Paths Lead to the City Zero](https://darkinterview.com/collections/uber/questions/reorder-routes-to-make-all-paths-lead-to-the-city-zero-f76c0759?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | May 2026 | High Frequency |
+| [Robots Matching Blocker Distances](https://darkinterview.com/collections/uber/questions/robots-matching-blocker-distances-206f5de4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Jump Game Variant](./jump-game-variant.md) · **Free** | Online Assessment, Phone Screen | Aug 2026 | High Frequency |
-| [Minimum Time to Absorb All Balls](https://darkinterview.com/collections/uber/questions/minimum-time-to-absorb-all-balls-20616bb6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen, Onsite | Jun 2026 | High Frequency |
 | [First Unique Number](https://darkinterview.com/collections/uber/questions/first-unique-number-ea68350f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | High Frequency |
+| [Minimum Time to Absorb All Balls](https://darkinterview.com/collections/uber/questions/minimum-time-to-absorb-all-balls-20616bb6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen, Onsite | Jun 2026 | High Frequency |
+| [Design Parking Lot (OOD)](https://darkinterview.com/collections/uber/questions/design-parking-lot-ood-ce46b3eb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Purchase Optimization](https://darkinterview.com/collections/uber/questions/purchase-optimization-6a70f181?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Mar 2026 | High Frequency |
 | [Balanced Numbers in a Permutation](https://darkinterview.com/collections/uber/questions/balanced-numbers-in-a-permutation-efe514a3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | May 2026 | High Frequency |
-| [Robots Matching Blocker Distances](https://darkinterview.com/collections/uber/questions/robots-matching-blocker-distances-206f5de4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Maximize Pipeline Throughput](https://darkinterview.com/collections/uber/questions/maximize-pipeline-throughput-dcf4107b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Jun 2026 | High Frequency |
-| [Design Parking Lot (OOD)](https://darkinterview.com/collections/uber/questions/design-parking-lot-ood-ce46b3eb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Count Paths That Can Form a Palindrome in a Tree](https://darkinterview.com/collections/uber/questions/count-paths-that-can-form-a-palindrome-in-a-tree-83a14d0d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Aug 2026 | High Frequency |
 | [Palindrome Ancestor Path Queries](https://darkinterview.com/collections/uber/questions/palindrome-ancestor-path-queries-36e3d703?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Aug 2026 | High Frequency |
+| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://darkinterview.com/collections/uber/questions/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit-b43c6886?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Final Prices With a Special Discount in a Shop](https://darkinterview.com/collections/uber/questions/final-prices-with-a-special-discount-in-a-shop-440ed82f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Feb 2026 | Medium Frequency |
-| [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://darkinterview.com/collections/uber/questions/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit-b43c6886?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | May 2026 | Medium Frequency |
 | [Kth Smallest Element in a BST](https://darkinterview.com/collections/uber/questions/kth-smallest-element-in-a-bst-fb0e1d51?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 | Medium Frequency |
 | [Construct Quad Tree](https://darkinterview.com/collections/uber/questions/construct-quad-tree-e964c0db?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | Medium Frequency |
 | [Number of Islands I](https://darkinterview.com/collections/uber/questions/number-of-islands-i-fa695cb1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | Medium Frequency |
@@ -117,6 +117,7 @@ The 60 active questions break down into 51 Coding, 6 System Design, 2 ML Coding 
 | [Build a Directory Tree and Find Full File Paths](https://darkinterview.com/collections/uber/questions/build-a-directory-tree-and-find-full-file-paths-c20aeed7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [Best Currency Conversion Rate](https://darkinterview.com/collections/uber/questions/best-currency-conversion-rate-4f7b9557?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Cheapest Round-Trip Flight with Departure Before Return](https://darkinterview.com/collections/uber/questions/cheapest-round-trip-flight-with-departure-before-return-009af411?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
+| [Count Distinct Travelers per City Triplet](https://darkinterview.com/collections/uber/questions/count-distinct-travelers-per-city-triplet-71bc06c3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 | [Filesystem with mkdir, pwd, and Wildcard cd](https://darkinterview.com/collections/uber/questions/filesystem-with-mkdir-pwd-and-wildcard-cd-b5400d49?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Find the Closest Palindrome (Greater-Only Variant)](https://darkinterview.com/collections/uber/questions/find-the-closest-palindrome-greater-only-variant-601d5ad9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [K Closest Points to Origin](https://darkinterview.com/collections/uber/questions/k-closest-points-to-origin-b04342da?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
@@ -130,8 +131,8 @@ The 60 active questions break down into 51 Coding, 6 System Design, 2 ML Coding 
 | --- | --- | --- | --- |
 | [Design an Online Shopping Cart](https://darkinterview.com/collections/uber/questions/design-an-online-shopping-cart-271d10b9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | May 2026 | High Frequency |
 | [Design Driver Heatmap](https://darkinterview.com/collections/uber/questions/design-driver-heatmap-7fe6171d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | May 2026 | High Frequency |
-| [Design a Driver Leaderboard Based on Reviews](https://darkinterview.com/collections/uber/questions/design-a-driver-leaderboard-based-on-reviews-1c83af54?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 | [Design Messenger](https://darkinterview.com/collections/uber/questions/design-messenger-583f0ec7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
+| [Design a Driver Leaderboard Based on Reviews](https://darkinterview.com/collections/uber/questions/design-a-driver-leaderboard-based-on-reviews-1c83af54?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 | [Design a Distributed File System for Large Structured Data](https://darkinterview.com/collections/uber/questions/design-a-distributed-file-system-for-large-structured-data-1f27457c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Design a Nearby-Driver Proximity Service](https://darkinterview.com/collections/uber/questions/design-a-nearby-driver-proximity-service-67ab4b9a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 
@@ -142,11 +143,12 @@ The 60 active questions break down into 51 Coding, 6 System Design, 2 ML Coding 
 | [Implement Linear and Logistic Regression](https://darkinterview.com/collections/uber/questions/implement-linear-and-logistic-regression-0a190a8f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 | Medium Frequency |
 | [Toy Order Completion Analysis](https://darkinterview.com/collections/uber/questions/toy-order-completion-analysis-87443661?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 |  |
 
-### ML System Design · 1 question
+### ML System Design · 2 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
 | [Recommendation System](https://darkinterview.com/collections/uber/questions/recommendation-system-e74c0d66?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 | Medium Frequency |
+| [Predict Trip Duration for Ride-Hailing](https://darkinterview.com/collections/uber/questions/predict-trip-duration-for-ride-hailing-204db194?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 
 ---
 
