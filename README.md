@@ -32,7 +32,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Apple](./apple/README.md)** | [75 questions](./apple/README.md) | Coding, System Design, ML Coding, ML System Design | [LRU Cache](./apple/lru-cache.md) |
 | **[Roblox](./roblox/README.md)** | [34 questions](./roblox/README.md) | Coding, System Design, ML System Design, ML Coding | [Sliding-Window Rate Limiter](./roblox/sliding-window-rate-limiter.md) |
 | **[Datadog](./datadog/README.md)** | [17 questions](./datadog/README.md) | Coding, System Design, ML System Design | [Log and Query Matching](./datadog/log-and-query-matching.md) |
-| **[DoorDash](./doordash/README.md)** | [16 questions](./doordash/README.md) | System Design, AI Code Craft, Code Craft, Debugging, ML System Design | [Dasher Pay](./doordash/dasher-pay.md) |
+| **[DoorDash](./doordash/README.md)** | [18 questions](./doordash/README.md) | System Design, Code Craft, AI Code Craft, Debugging, ML System Design | [Dasher Pay](./doordash/dasher-pay.md) |
 | **[Google](./google/README.md)** | [74 questions](./google/README.md) | Coding, System Design, ML System Design | [Meeting Rooms and Minimum Fleet Assignment](./google/meeting-rooms-and-fleet-assignment.md) |
 | **[Harvey AI](./harvey/README.md)** | [12 questions](./harvey/README.md) | Coding, System Design, ML Coding, ML System Design | [Citation Highlighting](./harvey/citation-highlighting.md) |
 | **[Meta](./meta/README.md)** | [89 questions](./meta/README.md) | Coding, System Design, ML System Design, ML Coding, Other | [Minimum Remove to Make Valid Parentheses](./meta/minimum-remove-to-make-valid-parentheses.md) |
