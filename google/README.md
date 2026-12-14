@@ -2,7 +2,7 @@
 
 # Google Interview Questions
 
-**74 Google interview questions** reported by candidates, most recently in Nov 2026: 69 Coding, 3 System Design and 2 ML System Design.
+**89 Google interview questions** reported by candidates, most recently in Dec 2026: 84 Coding, 3 System Design and 2 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/google?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -21,69 +21,69 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Reported |
 | --- | --- | --- |
+| [Minimum Piano Hand Movements](https://darkinterview.com/collections/google/questions/minimum-piano-hand-movements-83ebbd4a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Determine Whether a Mahjong Hand Is Winning](https://darkinterview.com/collections/google/questions/determine-whether-a-mahjong-hand-is-winning-9373ec16?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Move Pieces with Walls and Circular Boundaries](https://darkinterview.com/collections/google/questions/move-pieces-with-walls-and-circular-boundaries-bb6543c1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Super Prime Cut Numbers](https://darkinterview.com/collections/google/questions/super-prime-cut-numbers-ff372518?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Stored Ranges with Point Queries](https://darkinterview.com/collections/google/questions/stored-ranges-with-point-queries-121a54e4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Subarrays with K Different Integers](https://darkinterview.com/collections/google/questions/subarrays-with-k-different-integers-0faad91c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Top K Largest Files in a Directory Tree](https://darkinterview.com/collections/google/questions/top-k-largest-files-in-a-directory-tree-0c32df5e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Restaurant Waitlist](https://darkinterview.com/collections/google/questions/restaurant-waitlist-f2007e55?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Expand Percent-Delimited Placeholders](https://darkinterview.com/collections/google/questions/expand-percent-delimited-placeholders-b9c0f1b8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Minimum Piano Hand Movements](https://darkinterview.com/collections/google/questions/minimum-piano-hand-movements-83ebbd4a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Consolidate Employee Shifts](https://darkinterview.com/collections/google/questions/consolidate-employee-shifts-7e040ab4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Server Shortest Distances with Failures and a Failure Radius](https://darkinterview.com/collections/google/questions/server-shortest-distances-with-failures-and-a-failure-radius-27a751b0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Meeting Rooms and Minimum Fleet Assignment](./meeting-rooms-and-fleet-assignment.md) · **Free** | Coding | Oct 2026 |
-| [Longest Monotonic Subarray with One Replacement](https://darkinterview.com/collections/google/questions/longest-monotonic-subarray-with-one-replacement-a77bc22b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Determine Whether a Mahjong Hand Is Winning](https://darkinterview.com/collections/google/questions/determine-whether-a-mahjong-hand-is-winning-9373ec16?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Longest Matrix Path with Previous-Step Momentum](https://darkinterview.com/collections/google/questions/longest-matrix-path-with-previous-step-momentum-af4801c8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Validate and Count Perfect Wake Numbers](https://darkinterview.com/collections/google/questions/validate-and-count-perfect-wake-numbers-15869a1f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Consistent Common Parent Sequence](https://darkinterview.com/collections/google/questions/consistent-common-parent-sequence-d97da423?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 
 ## Google interview questions by round
 
 Where in the Google interview process each question was reported. A question reported in more than one round is counted in each.
 
-### Phone Screen · 42 questions
+### Phone Screen · 51 questions
 
 - [Determine Whether a Mahjong Hand Is Winning](https://darkinterview.com/collections/google/questions/determine-whether-a-mahjong-hand-is-winning-9373ec16?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Feature Eligibility and Dependency Resolution](https://darkinterview.com/collections/google/questions/feature-eligibility-and-dependency-resolution-22e415e6?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Count Radius-Connected Point Clusters](https://darkinterview.com/collections/google/questions/count-radius-connected-point-clusters-db11f76c?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Hash Divided String](https://darkinterview.com/collections/google/questions/hash-divided-string-84fe6775?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Minimax Grid Paths and Network Delay](https://darkinterview.com/collections/google/questions/minimax-grid-paths-and-network-delay-fcc6ff07?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 37 more, listed [by type](#google-interview-questions-by-type) below with their rounds
+- and 46 more, listed [by type](#google-interview-questions-by-type) below with their rounds
 
-### Onsite · 58 questions
+### Onsite · 64 questions
 
 - [Top K Frequent Elements and Large Logs](https://darkinterview.com/collections/google/questions/top-k-frequent-elements-and-large-logs-d5554b8c?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Boolean Expression Tree Leaf Flips](https://darkinterview.com/collections/google/questions/boolean-expression-tree-leaf-flips-0d5fe31c?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Directory Tree Total Size and Cached Queries](https://darkinterview.com/collections/google/questions/directory-tree-total-size-and-cached-queries-5c258cb3?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Longest Matrix Path with Previous-Step Momentum](https://darkinterview.com/collections/google/questions/longest-matrix-path-with-previous-step-momentum-af4801c8?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Consistent Common Parent Sequence](https://darkinterview.com/collections/google/questions/consistent-common-parent-sequence-d97da423?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 53 more, listed [by type](#google-interview-questions-by-type) below with their rounds
+- and 59 more, listed [by type](#google-interview-questions-by-type) below with their rounds
 
 ## Google interview questions by type
 
-The 74 active questions break down into 69 Coding, 3 System Design and 2 ML System Design.
+The 89 active questions break down into 84 Coding, 3 System Design and 2 ML System Design.
 
-### Coding · 69 questions
+### Coding · 84 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
 | [Meeting Rooms and Minimum Fleet Assignment](./meeting-rooms-and-fleet-assignment.md) · **Free** | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Friendship Connectivity Over Time](https://darkinterview.com/collections/google/questions/friendship-connectivity-over-time-e34f24c1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | High Frequency |
-| [Restaurant Waitlist](https://darkinterview.com/collections/google/questions/restaurant-waitlist-f2007e55?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 | High Frequency |
+| [Restaurant Waitlist](https://darkinterview.com/collections/google/questions/restaurant-waitlist-f2007e55?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Minimum Piano Hand Movements](https://darkinterview.com/collections/google/questions/minimum-piano-hand-movements-83ebbd4a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Number of Islands and Incremental Land](https://darkinterview.com/collections/google/questions/number-of-islands-and-incremental-land-bc2f11d0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | High Frequency |
+| [Determine Whether a Mahjong Hand Is Winning](https://darkinterview.com/collections/google/questions/determine-whether-a-mahjong-hand-is-winning-9373ec16?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | High Frequency |
 | [Expand Percent-Delimited Placeholders](https://darkinterview.com/collections/google/questions/expand-percent-delimited-placeholders-b9c0f1b8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Longest Monotonic Subarray with One Replacement](https://darkinterview.com/collections/google/questions/longest-monotonic-subarray-with-one-replacement-a77bc22b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
-| [Minimum Piano Hand Movements](https://darkinterview.com/collections/google/questions/minimum-piano-hand-movements-83ebbd4a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Move Pieces with Walls and Circular Boundaries](https://darkinterview.com/collections/google/questions/move-pieces-with-walls-and-circular-boundaries-bb6543c1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Top K Frequent Elements and Large Logs](https://darkinterview.com/collections/google/questions/top-k-frequent-elements-and-large-logs-d5554b8c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jul 2026 | High Frequency |
 | [Boolean Expression Tree Leaf Flips](https://darkinterview.com/collections/google/questions/boolean-expression-tree-leaf-flips-0d5fe31c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | High Frequency |
 | [Consolidate Employee Shifts](https://darkinterview.com/collections/google/questions/consolidate-employee-shifts-7e040ab4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Decode Nested Repetition](https://darkinterview.com/collections/google/questions/decode-nested-repetition-75d77bdb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 | High Frequency |
 | [Determine Unique Player Rankings](https://darkinterview.com/collections/google/questions/determine-unique-player-rankings-43002455?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | High Frequency |
-| [Determine Whether a Mahjong Hand Is Winning](https://darkinterview.com/collections/google/questions/determine-whether-a-mahjong-hand-is-winning-9373ec16?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 | High Frequency |
 | [Directory Tree Total Size and Cached Queries](https://darkinterview.com/collections/google/questions/directory-tree-total-size-and-cached-queries-5c258cb3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | High Frequency |
 | [Feature Eligibility and Dependency Resolution](https://darkinterview.com/collections/google/questions/feature-eligibility-and-dependency-resolution-22e415e6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 | High Frequency |
 | [Longest Matrix Path with Previous-Step Momentum](https://darkinterview.com/collections/google/questions/longest-matrix-path-with-previous-step-momentum-af4801c8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | High Frequency |
-| [Move Pieces with Walls and Circular Boundaries](https://darkinterview.com/collections/google/questions/move-pieces-with-walls-and-circular-boundaries-bb6543c1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 | High Frequency |
 | [Validate and Count Perfect Wake Numbers](https://darkinterview.com/collections/google/questions/validate-and-count-perfect-wake-numbers-15869a1f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Check Interval Conflicts](https://darkinterview.com/collections/google/questions/check-interval-conflicts-000ece46?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | Medium Frequency |
 | [Consistent Common Parent Sequence](https://darkinterview.com/collections/google/questions/consistent-common-parent-sequence-d97da423?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | Medium Frequency |
 | [Construct a Huffman Tree and Encoding](https://darkinterview.com/collections/google/questions/construct-a-huffman-tree-and-encoding-875dc48d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 | Medium Frequency |
-| [Count Lakes in the Island Containing a Point](https://darkinterview.com/collections/google/questions/count-lakes-in-the-island-containing-a-point-5e2f08e9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | New |
+| [Count Lakes in the Island Containing a Point](https://darkinterview.com/collections/google/questions/count-lakes-in-the-island-containing-a-point-5e2f08e9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
 | [Count Radius-Connected Point Clusters](https://darkinterview.com/collections/google/questions/count-radius-connected-point-clusters-db11f76c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 | Medium Frequency |
 | [Deduplicate and Order Batch and Streaming Logs](https://darkinterview.com/collections/google/questions/deduplicate-and-order-batch-and-streaming-logs-48a12282?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 | Medium Frequency |
 | [Emit Nearby Groups from a Stream](https://darkinterview.com/collections/google/questions/emit-nearby-groups-from-a-stream-40956bd8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 | Medium Frequency |
@@ -101,42 +101,57 @@ The 74 active questions break down into 69 Coding, 3 System Design and 2 ML Syst
 | [Obstacle Grid Paths and Cat Avoidance](https://darkinterview.com/collections/google/questions/obstacle-grid-paths-and-cat-avoidance-bf07f913?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | Medium Frequency |
 | [Predict the Most Frequent Next Word](https://darkinterview.com/collections/google/questions/predict-the-most-frequent-next-word-8ae7bf8d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | Medium Frequency |
 | [Print All N-Digit Numbers](https://darkinterview.com/collections/google/questions/print-all-n-digit-numbers-8900a396?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 | Medium Frequency |
-| [Random Pick with Weight](https://darkinterview.com/collections/google/questions/random-pick-with-weight-b04b9d70?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | New |
+| [Random Pick with Weight](https://darkinterview.com/collections/google/questions/random-pick-with-weight-b04b9d70?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
 | [Return All Dictionary Words Matching a Prefix](https://darkinterview.com/collections/google/questions/return-all-dictionary-words-matching-a-prefix-fb584cb4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 | Medium Frequency |
 | [Rotate and Reflect Rectangular and Sparse Matrices](https://darkinterview.com/collections/google/questions/rotate-and-reflect-rectangular-and-sparse-matrices-5b071907?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 | Medium Frequency |
-| [Russian Doll Envelopes](https://darkinterview.com/collections/google/questions/russian-doll-envelopes-a6209eba?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | New |
-| [Server Shortest Distances with Failures and a Failure Radius](https://darkinterview.com/collections/google/questions/server-shortest-distances-with-failures-and-a-failure-radius-27a751b0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Russian Doll Envelopes](https://darkinterview.com/collections/google/questions/russian-doll-envelopes-a6209eba?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
+| [Server Shortest Distances with Failures and a Failure Radius](https://darkinterview.com/collections/google/questions/server-shortest-distances-with-failures-and-a-failure-radius-27a751b0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | Medium Frequency |
 | [Sliding Window Average Excluding the Largest K Values](https://darkinterview.com/collections/google/questions/sliding-window-average-excluding-the-largest-k-values-68299962?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 | Medium Frequency |
 | [Snake Case Conversion and Repository Refactoring](https://darkinterview.com/collections/google/questions/snake-case-conversion-and-repository-refactoring-3447eb1f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jul 2026 | Medium Frequency |
-| [Sum of Distances in a Tree with Weighted Edges](https://darkinterview.com/collections/google/questions/sum-of-distances-in-a-tree-with-weighted-edges-effc5877?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | New |
+| [Sum of Distances in a Tree with Weighted Edges](https://darkinterview.com/collections/google/questions/sum-of-distances-in-a-tree-with-weighted-edges-effc5877?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
+| [Super Prime Cut Numbers](https://darkinterview.com/collections/google/questions/super-prime-cut-numbers-ff372518?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
 | [Tokenize Text with Longest and Priority Matches](https://darkinterview.com/collections/google/questions/tokenize-text-with-longest-and-priority-matches-eab30144?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jun 2026 | Medium Frequency |
 | [Track User Communications and Query the Most Active Users](https://darkinterview.com/collections/google/questions/track-user-communications-and-query-the-most-active-users-91a49279?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 | Medium Frequency |
 | [Alternating-Direction Jump Game with Value Updates](https://darkinterview.com/collections/google/questions/alternating-direction-jump-game-with-value-updates-89b71ac5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Array Range Uniqueness Queries](https://darkinterview.com/collections/google/questions/array-range-uniqueness-queries-f8a7cac9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
+| [Assign People to Apartments by Housemate Preference](https://darkinterview.com/collections/google/questions/assign-people-to-apartments-by-housemate-preference-b94ad20c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Basic Calculator](https://darkinterview.com/collections/google/questions/basic-calculator-f2c53c8c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
+| [Binary Tree Level Order Traversal II](https://darkinterview.com/collections/google/questions/binary-tree-level-order-traversal-ii-eeca243e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
 | [Count Matrix Paths Through Checkpoints](https://darkinterview.com/collections/google/questions/count-matrix-paths-through-checkpoints-c124abb6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Course Schedule II](https://darkinterview.com/collections/google/questions/course-schedule-ii-ef627123?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
+| [Delete Nodes And Return Forest](https://darkinterview.com/collections/google/questions/delete-nodes-and-return-forest-a33558b9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
 | [Design Spreadsheet](https://darkinterview.com/collections/google/questions/design-spreadsheet-f6032c07?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
 | [Design Unix File Search API](https://darkinterview.com/collections/google/questions/design-unix-file-search-api-62875336?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [Employee Shift Timeline Table](https://darkinterview.com/collections/google/questions/employee-shift-timeline-table-6d72f141?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Find Best Anagram](https://darkinterview.com/collections/google/questions/find-best-anagram-301e9a6c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [Fixed Move Sequence to Exit a Maze](https://darkinterview.com/collections/google/questions/fixed-move-sequence-to-exit-a-maze-0a3c3058?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
+| [Koko Eating Bananas](https://darkinterview.com/collections/google/questions/koko-eating-bananas-f25c619c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
+| [Lowest Common Ancestor of an N-ary Tree with Parent Pointers](https://darkinterview.com/collections/google/questions/lowest-common-ancestor-of-an-n-ary-tree-with-parent-pointers-7a9d3a2c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
+| [Majority Element II](https://darkinterview.com/collections/google/questions/majority-element-ii-3f53f334?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Maximum Coins with Three-Step Tokens](https://darkinterview.com/collections/google/questions/maximum-coins-with-three-step-tokens-e7fd8d87?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
 | [Maximum Profit in Job Scheduling](https://darkinterview.com/collections/google/questions/maximum-profit-in-job-scheduling-dcffd345?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Maximum-Area Rectangle at Any Orientation](https://darkinterview.com/collections/google/questions/maximum-area-rectangle-at-any-orientation-c054236c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
+| [Mean Intersection over Union of Bounding Boxes](https://darkinterview.com/collections/google/questions/mean-intersection-over-union-of-bounding-boxes-58f84a64?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Median of Two Sorted Arrays](https://darkinterview.com/collections/google/questions/median-of-two-sorted-arrays-1133276b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Merge Two Named Trees](https://darkinterview.com/collections/google/questions/merge-two-named-trees-182c4b51?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Plant Connected Crop Regions](https://darkinterview.com/collections/google/questions/plant-connected-crop-regions-7049d97b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
+| [Price Lookup at Query Timestamps](https://darkinterview.com/collections/google/questions/price-lookup-at-query-timestamps-ca01bc43?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Range Sum Query 2D - Immutable](https://darkinterview.com/collections/google/questions/range-sum-query-2d-immutable-0eaa8319?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Retrieve the First or Last K Elements](https://darkinterview.com/collections/google/questions/retrieve-the-first-or-last-k-elements-7b009f32?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jan 2026 |  |
+| [Shortest Distance from All Buildings](https://darkinterview.com/collections/google/questions/shortest-distance-from-all-buildings-c80ab308?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Shortest Paths and Nodes on Any Shortest Path](https://darkinterview.com/collections/google/questions/shortest-paths-and-nodes-on-any-shortest-path-a78c75e5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Shortest Substring Deletion for Distinct Remaining Characters](https://darkinterview.com/collections/google/questions/shortest-substring-deletion-for-distinct-remaining-characters-08371a0d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
+| [Stored Ranges with Point Queries](https://darkinterview.com/collections/google/questions/stored-ranges-with-point-queries-121a54e4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
+| [Subarrays with K Different Integers](https://darkinterview.com/collections/google/questions/subarrays-with-k-different-integers-0faad91c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
+| [Swipe Keyboard Word Matching](https://darkinterview.com/collections/google/questions/swipe-keyboard-word-matching-6ea5e15c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
+| [Top K Largest Files in a Directory Tree](https://darkinterview.com/collections/google/questions/top-k-largest-files-in-a-directory-tree-0c32df5e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 | [Trim a Binary Search Tree](https://darkinterview.com/collections/google/questions/trim-a-binary-search-tree-aa6824a6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 
 ### System Design · 3 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [AI Agent Billing-Token Rate Limiter](https://darkinterview.com/collections/google/questions/ai-agent-billing-token-rate-limiter-447064fb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | New |
+| [AI Agent Billing-Token Rate Limiter](https://darkinterview.com/collections/google/questions/ai-agent-billing-token-rate-limiter-447064fb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | Medium Frequency |
 | [Client-Side Offline Editing and Multi-Device Synchronization](https://darkinterview.com/collections/google/questions/client-side-offline-editing-and-multi-device-synchronization-1fe3848b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [Customer Service with Virtual Agent and Human Escalation](https://darkinterview.com/collections/google/questions/customer-service-with-virtual-agent-and-human-escalation-c95b848d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
 
