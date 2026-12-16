@@ -42,6 +42,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Robinhood](./robinhood/README.md)** | [17 questions](./robinhood/README.md) | Coding, System Design | [Service Dependency Load Factor / Course Schedule Graph](./robinhood/service-dependency-load-factor.md) |
 | **[Sierra AI](./sierra/README.md)** | [6 questions](./sierra/README.md) | Coding, System Design | [Conversation History](./sierra/conversation-history.md) |
 | **[Snapchat](./snapchat/README.md)** | [18 questions](./snapchat/README.md) | Coding, System Design, ML System Design | [Course Schedule](./snapchat/course-schedule.md) |
+| **[Glean](./glean/README.md)** | [12 questions](./glean/README.md) | Coding, ML System Design | [2048 Game](./glean/2048-game.md) |
 <!-- company-table:end -->
 
 ## 📚 Interview Guides
@@ -151,6 +152,9 @@ Find interview questions from these top tech companies. Each company folder open
 ├── snapchat/               # Snapchat interview questions
 │   ├── README.md           # Every reported question, by round and type
 │   └── course-schedule.md
+├── glean/                  # Glean interview questions
+│   ├── README.md           # Every reported question, by round and type
+│   └── 2048-game.md
 └── ...                     # More companies coming soon!
 ```
 <!-- repo-tree:end -->
