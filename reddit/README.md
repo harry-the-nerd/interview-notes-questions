@@ -25,13 +25,13 @@ Questions marked **Free** are written up in full in this repo. Every other title
 | [Report Chain](https://darkinterview.com/collections/reddit/questions/report-chain-4771c77f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Merge Chat Message Windows](https://darkinterview.com/collections/reddit/questions/merge-chat-message-windows-cecbf654?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Filter Comment Subtrees](https://darkinterview.com/collections/reddit/questions/filter-comment-subtrees-7941686d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Word Search](https://darkinterview.com/collections/reddit/questions/word-search-53ead92f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Post Click Prediction](https://darkinterview.com/collections/reddit/questions/post-click-prediction-cc7f6f7d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML Coding | Nov 2026 |
 | [Design Reddit's Post Comment Ranking System](https://darkinterview.com/collections/reddit/questions/design-reddits-post-comment-ranking-system-e2870865?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Design a BigQuery Agent](https://darkinterview.com/collections/reddit/questions/design-a-bigquery-agent-c1811cf9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Tennis Score Game](./tennis-score-game.md) · **Free** | Coding | Oct 2026 |
 | [Dictionary Word Transformation Path](https://darkinterview.com/collections/reddit/questions/dictionary-word-transformation-path-37eb326a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [Logger Rate Limiter](https://darkinterview.com/collections/reddit/questions/logger-rate-limiter-d3f16574?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Post Click Prediction](https://darkinterview.com/collections/reddit/questions/post-click-prediction-cc7f6f7d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML Coding | Oct 2026 |
-| [Design Reddit Live Chat](https://darkinterview.com/collections/reddit/questions/design-reddit-live-chat-807bb822?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
 
 ## Reddit interview questions by round
 
@@ -70,8 +70,8 @@ The 21 active questions break down into 11 Coding, 5 System Design, 3 ML System 
 | [Dictionary Word Transformation Path](https://darkinterview.com/collections/reddit/questions/dictionary-word-transformation-path-37eb326a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
 | [Filter Comment Subtrees](https://darkinterview.com/collections/reddit/questions/filter-comment-subtrees-7941686d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | Medium Frequency |
 | [Logger Rate Limiter](https://darkinterview.com/collections/reddit/questions/logger-rate-limiter-d3f16574?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
+| [Word Search](https://darkinterview.com/collections/reddit/questions/word-search-53ead92f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | Medium Frequency |
 | [Moderator List Hierarchy](./moderator-list-hierarchy.md) · **Free** | Phone Screen, Onsite | May 2026 |  |
-| [Word Search](https://darkinterview.com/collections/reddit/questions/word-search-53ead92f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [Odd Even Linked List](https://darkinterview.com/collections/reddit/questions/odd-even-linked-list-cec70fa5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
 | [Shortest Palindrome](https://darkinterview.com/collections/reddit/questions/shortest-palindrome-638695b0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
 
@@ -83,7 +83,7 @@ The 21 active questions break down into 11 Coding, 5 System Design, 3 ML System 
 | [Design a Gaming Leaderboard Service](https://darkinterview.com/collections/reddit/questions/design-a-gaming-leaderboard-service-626fbdd7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Mar 2026 | Medium Frequency |
 | [Design a Notification System for Reddit](https://darkinterview.com/collections/reddit/questions/design-a-notification-system-for-reddit-1d76f98c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | Medium Frequency |
 | [Design Reddit's Post Comment Ranking System](https://darkinterview.com/collections/reddit/questions/design-reddits-post-comment-ranking-system-e2870865?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
-| [Design a BigQuery Agent](https://darkinterview.com/collections/reddit/questions/design-a-bigquery-agent-c1811cf9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
+| [Design a BigQuery Agent](https://darkinterview.com/collections/reddit/questions/design-a-bigquery-agent-c1811cf9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
 
 ### ML System Design · 3 questions
 
@@ -97,7 +97,7 @@ The 21 active questions break down into 11 Coding, 5 System Design, 3 ML System 
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Post Click Prediction](https://darkinterview.com/collections/reddit/questions/post-click-prediction-cc7f6f7d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
+| [Post Click Prediction](https://darkinterview.com/collections/reddit/questions/post-click-prediction-cc7f6f7d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 
 ### ML Fundamentals · 1 question
 
