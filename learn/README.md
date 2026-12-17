@@ -11,5 +11,6 @@
 | **[Generative AI System Design Interview](./genai-system-design/README.md)** | [24 lessons](./genai-system-design/README.md) | [Introduction](./genai-system-design/gen-introduction.md)<br>[Interview Framework](./genai-system-design/gen-interview-framework.md)<br>[LLM Fundamentals for Design](./genai-system-design/gen-llm-fundamentals.md) |
 | **[Product Architecture Interview](./product-architecture/README.md)** | [12 lessons](./product-architecture/README.md) | [Interview Framework](./product-architecture/pa-framework.md) |
 | **[Behavioral Interview](./behavioral/README.md)** | [13 lessons](./behavioral/README.md) | [Introduction](./behavioral/bh-introduction.md)<br>[Interview Framework](./behavioral/bh-interview-framework.md) |
+| **[AI Coding Interview](./ai-coding-interview-guide.md)** | [1 guide](./ai-coding-interview-guide.md) | [How to Prepare for an AI Coding Interview](./ai-coding-interview-guide.md) |
 
 Practicing coding too? The [Blind 75 track](https://darkinterview.com/learn/blind75?utm_source=github&utm_medium=referral&utm_campaign=learn-lessons) on DarkInterview is free.

@@ -163,4 +163,6 @@ The central shift is from producing code to taking responsibility for it. A stro
 <!-- darkinterview-footer -->
 ---
 
+[All interview lessons](./README.md)
+
 *Read this guide on [DarkInterview](https://darkinterview.com/blog/ai-coding-interview-guide), and practice with real AI Coding interview questions from Meta, Stripe, Snapchat, and more in the [DarkInterview question bank](https://darkinterview.com).*

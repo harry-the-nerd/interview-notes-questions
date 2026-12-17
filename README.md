@@ -58,13 +58,8 @@ Courses from the [DarkInterview learning center](https://darkinterview.com/learn
 | **[Generative AI System Design Interview](./learn/genai-system-design/README.md)** | [24 lessons](./learn/genai-system-design/README.md) | [Introduction](./learn/genai-system-design/gen-introduction.md)<br>[Interview Framework](./learn/genai-system-design/gen-interview-framework.md)<br>[LLM Fundamentals for Design](./learn/genai-system-design/gen-llm-fundamentals.md) |
 | **[Product Architecture Interview](./learn/product-architecture/README.md)** | [12 lessons](./learn/product-architecture/README.md) | [Interview Framework](./learn/product-architecture/pa-framework.md) |
 | **[Behavioral Interview](./learn/behavioral/README.md)** | [13 lessons](./learn/behavioral/README.md) | [Introduction](./learn/behavioral/bh-introduction.md)<br>[Interview Framework](./learn/behavioral/bh-interview-framework.md) |
+| **[AI Coding Interview](./learn/ai-coding-interview-guide.md)** | [1 guide](./learn/ai-coding-interview-guide.md) | [How to Prepare for an AI Coding Interview](./learn/ai-coding-interview-guide.md) |
 <!-- learn-table:end -->
-
-## 📚 Interview Guides
-
-| Guide | What It Covers |
-| ----- | -------------- |
-| [How to Prepare for an AI Coding Interview](./guides/ai-coding-interview-guide.md) | What AI Coding rounds evaluate (judgement, understanding, production reasoning), the interview format, and how to practice |
 
 **Keywords**: AI Coding interview, OpenAI interview questions, Anthropic interview questions, Databricks interview questions, Perplexity interview questions, Stripe interview questions, Rippling interview questions, xAI interview questions, Netflix interview questions, Coinbase interview questions, Snowflake interview questions, Reddit interview questions, Uber interview questions, Apple interview questions, Roblox interview questions, Datadog interview questions, DoorDash interview questions, Google interview questions, Harvey interview questions, Meta interview questions, Palantir interview questions, Pinterest interview questions, Ramp interview questions, Robinhood interview questions, Sierra interview questions, Snapchat interview questions, tech interview preparation, software engineer interview, coding interview, system design interview, machine learning interview
 
@@ -72,14 +67,13 @@ Courses from the [DarkInterview learning center](https://darkinterview.com/learn
 
 <!-- repo-tree:start -->
 ```
-├── guides/                 # Interview preparation guides
-│   └── ai-coding-interview-guide.md
 ├── learn/                  # Interview lessons, free ones in full
 │   ├── system-design/
 │   ├── ml-system-design/
 │   ├── genai-system-design/
 │   ├── product-architecture/
-│   └── behavioral/
+│   ├── behavioral/
+│   └── ai-coding-interview-guide.md
 ├── openai/                 # OpenAI interview questions
 │   ├── README.md           # Every reported question, by round and type
 │   ├── INTERVIEW_GUIDE.md
