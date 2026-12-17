@@ -9,6 +9,7 @@ This repository contains **interview questions and scaffold code** used on [dark
 - **Real-world interview problems** modeled after actual technical interviews
 - **Starter code and project scaffolds** to help you practice in realistic environments
 - **Multiple question types** including debugging challenges and integration problems
+- **Interview lessons** on system design, ML and generative AI system design, product architecture, and behavioral rounds
 
 ## 🏢 Companies Covered
 
@@ -45,6 +46,20 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Glean](./glean/README.md)** | [12 questions](./glean/README.md) | Coding, ML System Design | [2048 Game](./glean/2048-game.md) |
 <!-- company-table:end -->
 
+## 🎓 Interview Lessons
+
+Courses from the [DarkInterview learning center](https://darkinterview.com/learn). Free lessons are here in full. The others have a preview and an outline, with a link to the full lesson on the site:
+
+<!-- learn-table:start -->
+| Track | All Lessons | Free in This Repo |
+| ----- | ----------- | ----------------- |
+| **[System Design Interview](./learn/system-design/README.md)** | [36 lessons](./learn/system-design/README.md) | [Introduction](./learn/system-design/introduction.md)<br>[Interview Framework](./learn/system-design/interview-framework.md)<br>[Non-Functional Requirements](./learn/system-design/system-characteristics.md)<br>[Network Communication](./learn/system-design/network-communication.md)<br>[Data Modeling](./learn/system-design/data-modeling.md)<br>[Database](./learn/system-design/database.md)<br>[Blob Store](./learn/system-design/blob-store.md)<br>[Design a URL Shortener](./learn/system-design/url-shortener.md)<br>[Design a Distributed KV Store](./learn/system-design/distributed-kv-store.md) |
+| **[ML System Design Interview](./learn/ml-system-design/README.md)** | [20 lessons](./learn/ml-system-design/README.md) | [Introduction](./learn/ml-system-design/ml-introduction.md)<br>[Interview Framework](./learn/ml-system-design/ml-interview-framework.md)<br>[Problem Framing](./learn/ml-system-design/ml-problem-framing.md) |
+| **[Generative AI System Design Interview](./learn/genai-system-design/README.md)** | [24 lessons](./learn/genai-system-design/README.md) | [Introduction](./learn/genai-system-design/gen-introduction.md)<br>[Interview Framework](./learn/genai-system-design/gen-interview-framework.md)<br>[LLM Fundamentals for Design](./learn/genai-system-design/gen-llm-fundamentals.md) |
+| **[Product Architecture Interview](./learn/product-architecture/README.md)** | [12 lessons](./learn/product-architecture/README.md) | [Interview Framework](./learn/product-architecture/pa-framework.md) |
+| **[Behavioral Interview](./learn/behavioral/README.md)** | [13 lessons](./learn/behavioral/README.md) | [Introduction](./learn/behavioral/bh-introduction.md)<br>[Interview Framework](./learn/behavioral/bh-interview-framework.md) |
+<!-- learn-table:end -->
+
 ## 📚 Interview Guides
 
 | Guide | What It Covers |
@@ -59,6 +74,12 @@ Find interview questions from these top tech companies. Each company folder open
 ```
 ├── guides/                 # Interview preparation guides
 │   └── ai-coding-interview-guide.md
+├── learn/                  # Interview lessons, free ones in full
+│   ├── system-design/
+│   ├── ml-system-design/
+│   ├── genai-system-design/
+│   ├── product-architecture/
+│   └── behavioral/
 ├── openai/                 # OpenAI interview questions
 │   ├── README.md           # Every reported question, by round and type
 │   ├── INTERVIEW_GUIDE.md
