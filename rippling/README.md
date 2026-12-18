@@ -2,7 +2,7 @@
 
 # Rippling Interview Questions
 
-**16 Rippling interview questions** reported by candidates, most recently in Nov 2026: 12 Coding and 4 System Design.
+**16 Rippling interview questions** reported by candidates, most recently in Dec 2026: 12 Coding and 4 System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/rippling?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -15,23 +15,23 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Rounds | Last reported |
 | --- | --- | --- | --- |
-| [Delivery Billing System](./delivery-billing-system.md) | Coding | Phone Screen, Onsite | Nov 2026 |
+| [Delivery Billing System](./delivery-billing-system.md) | Coding | Phone Screen, Onsite | Dec 2026 |
 | [In-Memory Key-Value Store with Transactions](./in-memory-kv-store.md) | Coding | Phone Screen | Mar 2026 |
 
 ## Most recently reported Rippling questions
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [Delivery Billing System](./delivery-billing-system.md) · **Free** | Coding | Nov 2026 |
+| [Delivery Billing System](./delivery-billing-system.md) · **Free** | Coding | Dec 2026 |
+| [Camel Cards (Simplified Poker)](https://darkinterview.com/collections/rippling/questions/camel-cards-simplified-poker-34b0e49b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Logger System (OOD)](https://darkinterview.com/collections/rippling/questions/logger-system-ood-992b5309?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Schedule a Future Salary Change (HR Payroll API)](https://darkinterview.com/collections/rippling/questions/schedule-a-future-salary-change-hr-payroll-api-05a88732?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Design a News Aggregator](https://darkinterview.com/collections/rippling/questions/design-a-news-aggregator-bf6887f2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
 | [Task Manager (Filter, Sort, Schedule)](https://darkinterview.com/collections/rippling/questions/task-manager-filter-sort-schedule-6fbcaf79?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Camel Cards (Simplified Poker)](https://darkinterview.com/collections/rippling/questions/camel-cards-simplified-poker-34b0e49b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Logger System (OOD)](https://darkinterview.com/collections/rippling/questions/logger-system-ood-992b5309?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Schedule a Future Salary Change (HR Payroll API)](https://darkinterview.com/collections/rippling/questions/schedule-a-future-salary-change-hr-payroll-api-05a88732?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Design a News Aggregator](https://darkinterview.com/collections/rippling/questions/design-a-news-aggregator-bf6887f2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Design an Ad Event Aggregator](https://darkinterview.com/collections/rippling/questions/design-an-ad-event-aggregator-05dcb916?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
+| [Design a Hotel Booking System](https://darkinterview.com/collections/rippling/questions/design-a-hotel-booking-system-5413a669?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Expense Rules Engine](https://darkinterview.com/collections/rippling/questions/expense-rules-engine-b9b28caf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [Currency Exchange Rate Conversion Queries](https://darkinterview.com/collections/rippling/questions/currency-exchange-rate-conversion-queries-bcd2b95b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
-| [Design a Hotel Booking System](https://darkinterview.com/collections/rippling/questions/design-a-hotel-booking-system-5413a669?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Aug 2026 |
 
 ## Rippling interview questions by round
 
@@ -63,12 +63,12 @@ The 16 active questions break down into 12 Coding and 4 System Design.
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Delivery Billing System](./delivery-billing-system.md) · **Free** | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Delivery Billing System](./delivery-billing-system.md) · **Free** | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Expense Rules Engine](https://darkinterview.com/collections/rippling/questions/expense-rules-engine-b9b28caf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Task Manager (Filter, Sort, Schedule)](https://darkinterview.com/collections/rippling/questions/task-manager-filter-sort-schedule-6fbcaf79?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Camel Cards (Simplified Poker)](https://darkinterview.com/collections/rippling/questions/camel-cards-simplified-poker-34b0e49b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Logger System (OOD)](https://darkinterview.com/collections/rippling/questions/logger-system-ood-992b5309?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Schedule a Future Salary Change (HR Payroll API)](https://darkinterview.com/collections/rippling/questions/schedule-a-future-salary-change-hr-payroll-api-05a88732?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Camel Cards (Simplified Poker)](https://darkinterview.com/collections/rippling/questions/camel-cards-simplified-poker-34b0e49b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
+| [Logger System (OOD)](https://darkinterview.com/collections/rippling/questions/logger-system-ood-992b5309?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
+| [Schedule a Future Salary Change (HR Payroll API)](https://darkinterview.com/collections/rippling/questions/schedule-a-future-salary-change-hr-payroll-api-05a88732?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Web API for Article Voting System](https://darkinterview.com/collections/rippling/questions/web-api-for-article-voting-system-5c536123?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 | Medium Frequency |
 | [Currency Exchange Rate Conversion Queries](https://darkinterview.com/collections/rippling/questions/currency-exchange-rate-conversion-queries-bcd2b95b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [In-Memory Key-Value Store with Transactions](./in-memory-kv-store.md) · **Free** | Phone Screen | Mar 2026 |  |
@@ -80,9 +80,9 @@ The 16 active questions break down into 12 Coding and 4 System Design.
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Design a News Aggregator](https://darkinterview.com/collections/rippling/questions/design-a-news-aggregator-bf6887f2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Design a News Aggregator](https://darkinterview.com/collections/rippling/questions/design-a-news-aggregator-bf6887f2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Design an Ad Event Aggregator](https://darkinterview.com/collections/rippling/questions/design-an-ad-event-aggregator-05dcb916?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Design a Hotel Booking System](https://darkinterview.com/collections/rippling/questions/design-a-hotel-booking-system-5413a669?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | High Frequency |
+| [Design a Hotel Booking System](https://darkinterview.com/collections/rippling/questions/design-a-hotel-booking-system-5413a669?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Social Media News Feed](https://darkinterview.com/collections/rippling/questions/social-media-news-feed-2293baf2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 
 ---
