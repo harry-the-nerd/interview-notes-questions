@@ -44,6 +44,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Sierra AI](./sierra/README.md)** | [6 questions](./sierra/README.md) | Coding, System Design | [Conversation History](./sierra/conversation-history.md) |
 | **[Snapchat](./snapchat/README.md)** | [18 questions](./snapchat/README.md) | Coding, System Design, ML System Design | [Course Schedule](./snapchat/course-schedule.md) |
 | **[Glean](./glean/README.md)** | [12 questions](./glean/README.md) | Coding, ML System Design | [2048 Game](./glean/2048-game.md) |
+| **[Waymo](./waymo/README.md)** | [33 questions](./waymo/README.md) | Coding, System Design, ML Coding, ML Fundamentals | [Count Element Frequencies in a Fixed-Range Array](./waymo/count-element-frequencies-in-a-fixed-range-array.md) |
 <!-- company-table:end -->
 
 ## 🎓 Interview Lessons
@@ -170,6 +171,9 @@ Courses from the [DarkInterview learning center](https://darkinterview.com/learn
 ├── glean/                  # Glean interview questions
 │   ├── README.md           # Every reported question, by round and type
 │   └── 2048-game.md
+├── waymo/                  # Waymo interview questions
+│   ├── README.md           # Every reported question, by round and type
+│   └── count-element-frequencies-in-a-fixed-range-array.md
 └── ...                     # More companies coming soon!
 ```
 <!-- repo-tree:end -->
