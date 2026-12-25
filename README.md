@@ -30,7 +30,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Snowflake](./snowflake/README.md)** | [56 questions](./snowflake/README.md) | Coding, System Design, ML System Design | [Tree Levels After Node Deletions II](./snowflake/tree-levels-after-node-deletions-ii.md)<br>[Design In-Memory File System](./snowflake/design-in-memory-file-system.md) |
 | **[Reddit](./reddit/README.md)** | [21 questions](./reddit/README.md) | Coding, System Design, ML System Design, ML Coding, ML Fundamentals | [Tennis Score Game](./reddit/tennis-score-game.md)<br>[Moderator List Hierarchy](./reddit/moderator-list-hierarchy.md) |
 | **[Uber](./uber/README.md)** | [62 questions](./uber/README.md) | Coding, System Design, ML Coding, ML System Design | [Minimum Reversal](./uber/minimum-reversal.md)<br>[Jump Game Variant](./uber/jump-game-variant.md) |
-| **[Apple](./apple/README.md)** | [75 questions](./apple/README.md) | Coding, System Design, ML Coding, ML System Design | [LRU Cache](./apple/lru-cache.md) |
+| **[Apple](./apple/README.md)** | [85 questions](./apple/README.md) | Coding, ML Coding, System Design, ML System Design | [LRU Cache](./apple/lru-cache.md) |
 | **[Roblox](./roblox/README.md)** | [34 questions](./roblox/README.md) | Coding, System Design, ML System Design, ML Coding | [Sliding-Window Rate Limiter](./roblox/sliding-window-rate-limiter.md) |
 | **[Datadog](./datadog/README.md)** | [17 questions](./datadog/README.md) | Coding, System Design, ML System Design | [Log and Query Matching](./datadog/log-and-query-matching.md) |
 | **[DoorDash](./doordash/README.md)** | [18 questions](./doordash/README.md) | System Design, Code Craft, AI Code Craft, Debugging, ML System Design | [Dasher Pay](./doordash/dasher-pay.md) |

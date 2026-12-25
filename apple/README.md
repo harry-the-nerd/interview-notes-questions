@@ -2,7 +2,7 @@
 
 # Apple Interview Questions
 
-**75 Apple interview questions** reported by candidates, most recently in Nov 2026: 58 Coding, 8 System Design, 6 ML Coding and 3 ML System Design.
+**85 Apple interview questions** reported by candidates, most recently in Dec 2026: 64 Coding, 9 ML Coding, 8 System Design and 4 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/apple?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -15,22 +15,22 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Rounds | Last reported |
 | --- | --- | --- | --- |
-| [LRU Cache](./lru-cache.md) | Coding | Phone Screen, Onsite | Nov 2026 |
+| [LRU Cache](./lru-cache.md) | Coding | Phone Screen, Onsite | Dec 2026 |
 
 ## Most recently reported Apple questions
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [LRU Cache](./lru-cache.md) · **Free** | Coding | Nov 2026 |
-| [Merge Intervals](https://darkinterview.com/collections/apple/questions/merge-intervals-64f67366?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Design a Food Rating System](https://darkinterview.com/collections/apple/questions/design-a-food-rating-system-aab97481?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Evaluate Division](https://darkinterview.com/collections/apple/questions/evaluate-division-9b6f892a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Subarray Product Less Than K](https://darkinterview.com/collections/apple/questions/subarray-product-less-than-k-37a9d7c6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Validate Binary Search Tree](https://darkinterview.com/collections/apple/questions/validate-binary-search-tree-b398e303?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Notification System for Apple Devices](https://darkinterview.com/collections/apple/questions/notification-system-for-apple-devices-df2e7acc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
-| [Design ChatGPT](https://darkinterview.com/collections/apple/questions/design-chatgpt-9ef3b5b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Nov 2026 |
-| [Design Hit Counter](https://darkinterview.com/collections/apple/questions/design-hit-counter-00153d02?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Count Nodes in a Chain](https://darkinterview.com/collections/apple/questions/count-nodes-in-a-chain-6b343020?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
+| [LRU Cache](./lru-cache.md) · **Free** | Coding | Dec 2026 |
+| [Unit Conversion II](https://darkinterview.com/collections/apple/questions/unit-conversion-ii-9afbf87e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Serialize and Deserialize Binary Tree](https://darkinterview.com/collections/apple/questions/serialize-and-deserialize-binary-tree-967772e8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Count Nodes in a Complete Binary Tree](https://darkinterview.com/collections/apple/questions/count-nodes-in-a-complete-binary-tree-882ee3c2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Meeting Rooms II](https://darkinterview.com/collections/apple/questions/meeting-rooms-ii-c2e9bf6c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Review and Harden a Job API](https://darkinterview.com/collections/apple/questions/review-and-harden-a-job-api-ae46c089?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Tenant Quota Enforcer](https://darkinterview.com/collections/apple/questions/tenant-quota-enforcer-aaf403a2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Check Whether a Camera Can See a 3D Point](https://darkinterview.com/collections/apple/questions/check-whether-a-camera-can-see-a-3d-point-db1858a0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML Coding | Dec 2026 |
+| [Fit a Plane to Transformed 3D Points](https://darkinterview.com/collections/apple/questions/fit-a-plane-to-transformed-3d-points-f7268293?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML Coding | Dec 2026 |
+| [Implement a Simple 3D Gaussian Splatting Renderer](https://darkinterview.com/collections/apple/questions/implement-a-simple-3d-gaussian-splatting-renderer-28270c3b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML Coding | Dec 2026 |
 
 ## Apple interview questions by round
 
@@ -40,23 +40,23 @@ Where in the Apple interview process each question was reported. A question repo
 
 - [Merge Two Strings by Longest Edge Overlap](https://darkinterview.com/collections/apple/questions/merge-two-strings-by-longest-edge-overlap-e080e3b9?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 
-### Phone Screen · 51 questions
+### Phone Screen · 56 questions
 
 - [Rotate Image](https://darkinterview.com/collections/apple/questions/rotate-image-e2d114bd?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [Unit Conversion II](https://darkinterview.com/collections/apple/questions/unit-conversion-ii-9afbf87e?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Count Nodes in a Chain](https://darkinterview.com/collections/apple/questions/count-nodes-in-a-chain-6b343020?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Group Anagrams](https://darkinterview.com/collections/apple/questions/group-anagrams-2af3c9ef?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Implement Trie (Prefix Tree)](https://darkinterview.com/collections/apple/questions/implement-trie-prefix-tree-5e6485a1?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Number of Islands](https://darkinterview.com/collections/apple/questions/number-of-islands-d804cdae?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 46 more, listed [by type](#apple-interview-questions-by-type) below with their rounds
+- and 51 more, listed [by type](#apple-interview-questions-by-type) below with their rounds
 
-### Onsite · 31 questions
+### Onsite · 37 questions
 
 - [Best Time to Buy and Sell Stock](https://darkinterview.com/collections/apple/questions/best-time-to-buy-and-sell-stock-02623bf3?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Best Time to Buy and Sell Stock II](https://darkinterview.com/collections/apple/questions/best-time-to-buy-and-sell-stock-ii-7f522c0d?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Bold Words in String](https://darkinterview.com/collections/apple/questions/bold-words-in-string-ef3a2c2c?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Design TTL Cache](https://darkinterview.com/collections/apple/questions/design-ttl-cache-73247273?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Find Median (Oracle Variant)](https://darkinterview.com/collections/apple/questions/find-median-oracle-variant-ebc99625?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 26 more, listed [by type](#apple-interview-questions-by-type) below with their rounds
+- and 32 more, listed [by type](#apple-interview-questions-by-type) below with their rounds
 
 ### Campus Recruiting · 1 question
 
@@ -64,37 +64,39 @@ Where in the Apple interview process each question was reported. A question repo
 
 ## Apple interview questions by type
 
-The 75 active questions break down into 58 Coding, 8 System Design, 6 ML Coding and 3 ML System Design.
+The 85 active questions break down into 64 Coding, 9 ML Coding, 8 System Design and 4 ML System Design.
 
-### Coding · 58 questions
+### Coding · 64 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [LRU Cache](./lru-cache.md) · **Free** | Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [LRU Cache](./lru-cache.md) · **Free** | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Design Hit Counter](https://darkinterview.com/collections/apple/questions/design-hit-counter-00153d02?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
 | [Merge Intervals](https://darkinterview.com/collections/apple/questions/merge-intervals-64f67366?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | Medium Frequency |
 | [Rotate Image](https://darkinterview.com/collections/apple/questions/rotate-image-e2d114bd?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 | Medium Frequency |
+| [Unit Conversion II](https://darkinterview.com/collections/apple/questions/unit-conversion-ii-9afbf87e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | Medium Frequency |
 | [Binary Tree Vertical Order Traversal](https://darkinterview.com/collections/apple/questions/binary-tree-vertical-order-traversal-33eba548?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jun 2026 |  |
-| [Count Nodes in a Chain](https://darkinterview.com/collections/apple/questions/count-nodes-in-a-chain-6b343020?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 | New |
+| [Count Nodes in a Chain](https://darkinterview.com/collections/apple/questions/count-nodes-in-a-chain-6b343020?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Decode String](https://darkinterview.com/collections/apple/questions/decode-string-8d7bcac0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | May 2026 |  |
 | [Group Anagrams](https://darkinterview.com/collections/apple/questions/group-anagrams-2af3c9ef?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 | [Implement Trie (Prefix Tree)](https://darkinterview.com/collections/apple/questions/implement-trie-prefix-tree-5e6485a1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Number of Islands](https://darkinterview.com/collections/apple/questions/number-of-islands-d804cdae?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Number of Islands II](https://darkinterview.com/collections/apple/questions/number-of-islands-ii-5aef6209?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
-| [Unit Conversion II](https://darkinterview.com/collections/apple/questions/unit-conversion-ii-9afbf87e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
-| [3D Grid Diagonal Walk Probability](https://darkinterview.com/collections/apple/questions/3d-grid-diagonal-walk-probability-647fed7f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 | New |
+| [Serialize and Deserialize Binary Tree](https://darkinterview.com/collections/apple/questions/serialize-and-deserialize-binary-tree-967772e8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 |  |
+| [3D Grid Diagonal Walk Probability](https://darkinterview.com/collections/apple/questions/3d-grid-diagonal-walk-probability-647fed7f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Best Time to Buy and Sell Stock](https://darkinterview.com/collections/apple/questions/best-time-to-buy-and-sell-stock-02623bf3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
 | [Best Time to Buy and Sell Stock II](https://darkinterview.com/collections/apple/questions/best-time-to-buy-and-sell-stock-ii-7f522c0d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
 | [Binary Search Tree Iterator](https://darkinterview.com/collections/apple/questions/binary-search-tree-iterator-107ccace?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jan 2026 |  |
 | [Bold Words in String](https://darkinterview.com/collections/apple/questions/bold-words-in-string-ef3a2c2c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |  |
 | [Cheapest Flights Within K Stops](https://darkinterview.com/collections/apple/questions/cheapest-flights-within-k-stops-bd2d5302?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
 | [Container With Most Water](https://darkinterview.com/collections/apple/questions/container-with-most-water-da20f944?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
+| [Count Nodes in a Complete Binary Tree](https://darkinterview.com/collections/apple/questions/count-nodes-in-a-complete-binary-tree-882ee3c2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
 | [Course Schedule](https://darkinterview.com/collections/apple/questions/course-schedule-595d2d7a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 |  |
 | [Design a Deck of Cards](https://darkinterview.com/collections/apple/questions/design-a-deck-of-cards-957a08f4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
-| [Design a Food Rating System](https://darkinterview.com/collections/apple/questions/design-a-food-rating-system-aab97481?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Design a Food Rating System](https://darkinterview.com/collections/apple/questions/design-a-food-rating-system-aab97481?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Design a HashMap](https://darkinterview.com/collections/apple/questions/design-a-hashmap-57fda279?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Design TTL Cache](https://darkinterview.com/collections/apple/questions/design-ttl-cache-73247273?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
-| [Evaluate Division](https://darkinterview.com/collections/apple/questions/evaluate-division-9b6f892a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Evaluate Division](https://darkinterview.com/collections/apple/questions/evaluate-division-9b6f892a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Find K Pairs with Smallest Sums](https://darkinterview.com/collections/apple/questions/find-k-pairs-with-smallest-sums-69a47044?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
 | [Find Median (Oracle Variant)](https://darkinterview.com/collections/apple/questions/find-median-oracle-variant-ebc99625?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jan 2026 |  |
 | [Flood Fill](https://darkinterview.com/collections/apple/questions/flood-fill-a2ee6cba?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jan 2026 |  |
@@ -105,6 +107,7 @@ The 75 active questions break down into 58 Coding, 8 System Design, 6 ML Coding 
 | [Longest Mountain in Array](https://darkinterview.com/collections/apple/questions/longest-mountain-in-array-c7a6c1f7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Longest Substring Without Repeating Characters](https://darkinterview.com/collections/apple/questions/longest-substring-without-repeating-characters-fedf2611?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Maximum Number of Eaten Apples](https://darkinterview.com/collections/apple/questions/maximum-number-of-eaten-apples-62f661bf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
+| [Meeting Rooms II](https://darkinterview.com/collections/apple/questions/meeting-rooms-ii-c2e9bf6c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
 | [Merge K Sorted Lists](https://darkinterview.com/collections/apple/questions/merge-k-sorted-lists-90024072?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Merge Two Strings by Longest Edge Overlap](https://darkinterview.com/collections/apple/questions/merge-two-strings-by-longest-edge-overlap-e080e3b9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Sep 2026 |  |
 | [Odd Even Linked List](https://darkinterview.com/collections/apple/questions/odd-even-linked-list-3246dd35?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jan 2026 |  |
@@ -114,52 +117,59 @@ The 75 active questions break down into 58 Coding, 8 System Design, 6 ML Coding 
 | [Product of Array Except Self](https://darkinterview.com/collections/apple/questions/product-of-array-except-self-cf82923a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Random IP from Load Balancer](https://darkinterview.com/collections/apple/questions/random-ip-from-load-balancer-2d19d0ba?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Redundant Connection](https://darkinterview.com/collections/apple/questions/redundant-connection-3e329309?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
+| [Review and Harden a Job API](https://darkinterview.com/collections/apple/questions/review-and-harden-a-job-api-ae46c089?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
+| [Schedule Dependent Tasks](https://darkinterview.com/collections/apple/questions/schedule-dependent-tasks-74fe4d32?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Search a 2D Matrix](https://darkinterview.com/collections/apple/questions/search-a-2d-matrix-4c51f06e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
-| [Serialize and Deserialize Binary Tree](https://darkinterview.com/collections/apple/questions/serialize-and-deserialize-binary-tree-967772e8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Serialize and Deserialize N-ary Tree](https://darkinterview.com/collections/apple/questions/serialize-and-deserialize-n-ary-tree-8cead97d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [Shortest Bridge (Distance Between Two Islands)](https://darkinterview.com/collections/apple/questions/shortest-bridge-distance-between-two-islands-447f7789?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jan 2026 |  |
 | [Sparse Matrix Multiplication](https://darkinterview.com/collections/apple/questions/sparse-matrix-multiplication-756bfdc3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
-| [Subarray Product Less Than K](https://darkinterview.com/collections/apple/questions/subarray-product-less-than-k-37a9d7c6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Subarray Product Less Than K](https://darkinterview.com/collections/apple/questions/subarray-product-less-than-k-37a9d7c6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Subarray Sum Equals K](https://darkinterview.com/collections/apple/questions/subarray-sum-equals-k-3db5f49e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jan 2026 |  |
-| [Thread-Safe Concurrent Linked List](https://darkinterview.com/collections/apple/questions/thread-safe-concurrent-linked-list-5b5e3788?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | New |
+| [Tenant Quota Enforcer](https://darkinterview.com/collections/apple/questions/tenant-quota-enforcer-aaf403a2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
+| [Thread-Safe Callback Runner in C++](https://darkinterview.com/collections/apple/questions/thread-safe-callback-runner-in-c-64354883?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Thread-Safe Concurrent Linked List](https://darkinterview.com/collections/apple/questions/thread-safe-concurrent-linked-list-5b5e3788?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
 | [Top K Frequent Elements](https://darkinterview.com/collections/apple/questions/top-k-frequent-elements-3a5c6bdb?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Trapping Rain Water](https://darkinterview.com/collections/apple/questions/trapping-rain-water-8b6c9b57?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
 | [Valid Palindrome](https://darkinterview.com/collections/apple/questions/valid-palindrome-c86545f0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
-| [Validate Binary Search Tree](https://darkinterview.com/collections/apple/questions/validate-binary-search-tree-b398e303?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Validate Binary Search Tree](https://darkinterview.com/collections/apple/questions/validate-binary-search-tree-b398e303?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Write a Debounce Function](https://darkinterview.com/collections/apple/questions/write-a-debounce-function-2b5137ff?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
 | [Zero Out Duplicates and Sort](https://darkinterview.com/collections/apple/questions/zero-out-duplicates-and-sort-e0346fe5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
 
-### System Design · 8 questions
+### ML Coding · 9 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Ads Click Aggregator](https://darkinterview.com/collections/apple/questions/ads-click-aggregator-43fefc32?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 |  |
-| [Distributed Rate Limiter](https://darkinterview.com/collections/apple/questions/distributed-rate-limiter-131f3fc7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 |  |
-| [Log Processing System](https://darkinterview.com/collections/apple/questions/log-processing-system-d642d071?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
-| [Apple News Search (No ML)](https://darkinterview.com/collections/apple/questions/apple-news-search-no-ml-0052ebfc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
-| [Design Dropbox](https://darkinterview.com/collections/apple/questions/design-dropbox-14962eb5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
-| [Notification System for Apple Devices](https://darkinterview.com/collections/apple/questions/notification-system-for-apple-devices-df2e7acc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
-| [RBAC Role and Permission Check System](https://darkinterview.com/collections/apple/questions/rbac-role-and-permission-check-system-8b4d7307?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | New |
-| [Sink Service for Hardware Signals](https://darkinterview.com/collections/apple/questions/sink-service-for-hardware-signals-45b7ef01?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | New |
+| [Implement K-Means in NumPy or PyTorch](https://darkinterview.com/collections/apple/questions/implement-k-means-in-numpy-or-pytorch-412b2f90?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Mar 2026 |  |
+| [Bag-of-Words Similarity Search from Scratch](https://darkinterview.com/collections/apple/questions/bag-of-words-similarity-search-from-scratch-59b87be9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
+| [Check Whether a Camera Can See a 3D Point](https://darkinterview.com/collections/apple/questions/check-whether-a-camera-can-see-a-3d-point-db1858a0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
+| [Debug a Buggy UNet in PyTorch](https://darkinterview.com/collections/apple/questions/debug-a-buggy-unet-in-pytorch-5483ed9c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
+| [Fit a Plane to Transformed 3D Points](https://darkinterview.com/collections/apple/questions/fit-a-plane-to-transformed-3d-points-f7268293?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
+| [Implement a Simple 3D Gaussian Splatting Renderer](https://darkinterview.com/collections/apple/questions/implement-a-simple-3d-gaussian-splatting-renderer-28270c3b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
+| [Implement an Image Filter](https://darkinterview.com/collections/apple/questions/implement-an-image-filter-1d0a86ae?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |  |
+| [Online Token Processing, Embeddings, and Classification](https://darkinterview.com/collections/apple/questions/online-token-processing-embeddings-and-classification-6141ac9d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |  |
+| [Query Image Similarity Search](https://darkinterview.com/collections/apple/questions/query-image-similarity-search-b3fda6df?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |  |
 
-### ML Coding · 6 questions
-
-| Question | Rounds | Last reported |
-| --- | --- | --- |
-| [Implement K-Means in NumPy or PyTorch](https://darkinterview.com/collections/apple/questions/implement-k-means-in-numpy-or-pytorch-412b2f90?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Mar 2026 |
-| [Bag-of-Words Similarity Search from Scratch](https://darkinterview.com/collections/apple/questions/bag-of-words-similarity-search-from-scratch-59b87be9?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |
-| [Debug a Buggy UNet in PyTorch](https://darkinterview.com/collections/apple/questions/debug-a-buggy-unet-in-pytorch-5483ed9c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |
-| [Implement an Image Filter](https://darkinterview.com/collections/apple/questions/implement-an-image-filter-1d0a86ae?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |
-| [Online Token Processing, Embeddings, and Classification](https://darkinterview.com/collections/apple/questions/online-token-processing-embeddings-and-classification-6141ac9d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Mar 2026 |
-| [Query Image Similarity Search](https://darkinterview.com/collections/apple/questions/query-image-similarity-search-b3fda6df?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |
-
-### ML System Design · 3 questions
+### System Design · 8 questions
 
 | Question | Rounds | Last reported |
 | --- | --- | --- |
-| [Design ChatGPT](https://darkinterview.com/collections/apple/questions/design-chatgpt-9ef3b5b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |
-| [Design App Store Search](https://darkinterview.com/collections/apple/questions/design-app-store-search-d83de451?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |
-| [Design News Feed](https://darkinterview.com/collections/apple/questions/design-news-feed-e5dbc189?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |
+| [Ads Click Aggregator](https://darkinterview.com/collections/apple/questions/ads-click-aggregator-43fefc32?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Apr 2026 |
+| [Distributed Rate Limiter](https://darkinterview.com/collections/apple/questions/distributed-rate-limiter-131f3fc7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 |
+| [Log Processing System](https://darkinterview.com/collections/apple/questions/log-processing-system-d642d071?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |
+| [Apple News Search (No ML)](https://darkinterview.com/collections/apple/questions/apple-news-search-no-ml-0052ebfc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |
+| [Design Dropbox](https://darkinterview.com/collections/apple/questions/design-dropbox-14962eb5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |
+| [Notification System for Apple Devices](https://darkinterview.com/collections/apple/questions/notification-system-for-apple-devices-df2e7acc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |
+| [RBAC Role and Permission Check System](https://darkinterview.com/collections/apple/questions/rbac-role-and-permission-check-system-8b4d7307?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |
+| [Sink Service for Hardware Signals](https://darkinterview.com/collections/apple/questions/sink-service-for-hardware-signals-45b7ef01?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |
+
+### ML System Design · 4 questions
+
+| Question | Rounds | Last reported | Tag |
+| --- | --- | --- | --- |
+| [Design ChatGPT](https://darkinterview.com/collections/apple/questions/design-chatgpt-9ef3b5b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
+| [Design App Store Search](https://darkinterview.com/collections/apple/questions/design-app-store-search-d83de451?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
+| [Design News Feed](https://darkinterview.com/collections/apple/questions/design-news-feed-e5dbc189?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
+| [Measure Shoe Size with Apple Devices](https://darkinterview.com/collections/apple/questions/measure-shoe-size-with-apple-devices-c017f5d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 
 ---
 
