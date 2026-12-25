@@ -36,7 +36,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[DoorDash](./doordash/README.md)** | [18 questions](./doordash/README.md) | System Design, Code Craft, AI Code Craft, Debugging, ML System Design | [Dasher Pay](./doordash/dasher-pay.md) |
 | **[Google](./google/README.md)** | [89 questions](./google/README.md) | Coding, System Design, ML System Design | [Meeting Rooms and Minimum Fleet Assignment](./google/meeting-rooms-and-fleet-assignment.md) |
 | **[Harvey AI](./harvey/README.md)** | [13 questions](./harvey/README.md) | Coding, System Design, ML Coding, ML System Design | [Citation Highlighting](./harvey/citation-highlighting.md) |
-| **[Meta](./meta/README.md)** | [89 questions](./meta/README.md) | Coding, System Design, ML System Design, ML Coding, Other | [Minimum Remove to Make Valid Parentheses](./meta/minimum-remove-to-make-valid-parentheses.md) |
+| **[Meta](./meta/README.md)** | [93 questions](./meta/README.md) | Coding, System Design, ML System Design, ML Coding, Other | [Minimum Remove to Make Valid Parentheses](./meta/minimum-remove-to-make-valid-parentheses.md) |
 | **[Palantir](./palantir/README.md)** | [10 questions](./palantir/README.md) | Coding, System Design | [Code Review Round: City Roads Graph](./palantir/code-review-city-roads-graph.md) |
 | **[Pinterest](./pinterest/README.md)** | [47 questions](./pinterest/README.md) | Coding, System Design, ML System Design, ML Coding | [Escape Room](./pinterest/escape-room.md) |
 | **[Ramp](./ramp/README.md)** | [13 questions](./ramp/README.md) | Coding, System Design | [URL Maze Graph Traversal](./ramp/url-maze-graph-traversal.md) |
