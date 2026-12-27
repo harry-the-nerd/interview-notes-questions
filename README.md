@@ -45,6 +45,7 @@ Find interview questions from these top tech companies. Each company folder open
 | **[Snapchat](./snapchat/README.md)** | [18 questions](./snapchat/README.md) | Coding, System Design, ML System Design | [Course Schedule](./snapchat/course-schedule.md) |
 | **[Glean](./glean/README.md)** | [12 questions](./glean/README.md) | Coding, ML System Design | [2048 Game](./glean/2048-game.md) |
 | **[Waymo](./waymo/README.md)** | [33 questions](./waymo/README.md) | Coding, System Design, ML Coding, ML Fundamentals | [Count Element Frequencies in a Fixed-Range Array](./waymo/count-element-frequencies-in-a-fixed-range-array.md) |
+| **[LinkedIn](./linkedin/README.md)** | [44 questions](./linkedin/README.md) | Coding, ML Fundamentals, ML System Design, ML Coding, System Design | [Merge N-ary Trees by Key](./linkedin/merge-n-ary-trees-by-key.md) |
 <!-- company-table:end -->
 
 ## 🎓 Interview Lessons
@@ -174,6 +175,9 @@ Courses from the [DarkInterview learning center](https://darkinterview.com/learn
 ├── waymo/                  # Waymo interview questions
 │   ├── README.md           # Every reported question, by round and type
 │   └── count-element-frequencies-in-a-fixed-range-array.md
+├── linkedin/               # LinkedIn interview questions
+│   ├── README.md           # Every reported question, by round and type
+│   └── merge-n-ary-trees-by-key.md
 └── ...                     # More companies coming soon!
 ```
 <!-- repo-tree:end -->
