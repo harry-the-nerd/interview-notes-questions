@@ -2,7 +2,7 @@
 
 # Snapchat Interview Questions
 
-**18 Snapchat interview questions** reported by candidates, most recently in Nov 2026: 9 Coding, 5 System Design and 4 ML System Design.
+**21 Snapchat interview questions** reported by candidates, most recently in Dec 2026: 10 Coding, 7 System Design and 4 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/snapchat?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -21,16 +21,16 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Reported |
 | --- | --- | --- |
+| [Split Array Largest Sum](https://darkinterview.com/collections/snapchat/questions/split-array-largest-sum-685c8713?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Chat Message Backend](https://darkinterview.com/collections/snapchat/questions/chat-message-backend-42abf539?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Instagram Memories](https://darkinterview.com/collections/snapchat/questions/instagram-memories-96c13745?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
+| [Limited-Quantity Discount Codes](https://darkinterview.com/collections/snapchat/questions/limited-quantity-discount-codes-490da808?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
 | [ID Allocator](https://darkinterview.com/collections/snapchat/questions/id-allocator-3897a236?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Parent-Child Graph Traversal](https://darkinterview.com/collections/snapchat/questions/parent-child-graph-traversal-4caa8a20?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Org Chart and Skip-Level Pairs](https://darkinterview.com/collections/snapchat/questions/org-chart-and-skip-level-pairs-bd331e92?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Ads Ranking System](https://darkinterview.com/collections/snapchat/questions/ads-ranking-system-6a6e2d79?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Nov 2026 |
 | [Recommender System Retrieval and Ranking](https://darkinterview.com/collections/snapchat/questions/recommender-system-retrieval-and-ranking-e26b031c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Nov 2026 |
 | [CI/CD System with Control and Data Planes](https://darkinterview.com/collections/snapchat/questions/ci-cd-system-with-control-and-data-planes-fbde9921?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Oct 2026 |
-| [Short-Video Recommendations](https://darkinterview.com/collections/snapchat/questions/short-video-recommendations-cce8362a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Oct 2026 |
-| [Harmful Content Detection](https://darkinterview.com/collections/snapchat/questions/harmful-content-detection-bce97e34?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML System Design | Oct 2026 |
-| [LRU Cache](https://darkinterview.com/collections/snapchat/questions/lru-cache-fd5b3eea?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
-| [Most Stones Removed with Same Row or Column](https://darkinterview.com/collections/snapchat/questions/most-stones-removed-with-same-row-or-column-0d2f457a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Sep 2026 |
 
 ## Snapchat interview questions by round
 
@@ -44,20 +44,20 @@ Where in the Snapchat interview process each question was reported. A question r
 - [Escape the Spreading Fire](https://darkinterview.com/collections/snapchat/questions/escape-the-spreading-fire-69d414f8?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Most Stones Removed with Same Row or Column](https://darkinterview.com/collections/snapchat/questions/most-stones-removed-with-same-row-or-column-0d2f457a?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 
-### Onsite · 15 questions
+### Onsite · 18 questions
 
 - [Rate Limiter](https://darkinterview.com/collections/snapchat/questions/rate-limiter-b380798f?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [Split Array Largest Sum](https://darkinterview.com/collections/snapchat/questions/split-array-largest-sum-685c8713?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Parent-Child Graph Traversal](https://darkinterview.com/collections/snapchat/questions/parent-child-graph-traversal-4caa8a20?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Chat Message Backend](https://darkinterview.com/collections/snapchat/questions/chat-message-backend-42abf539?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Org Chart and Skip-Level Pairs](https://darkinterview.com/collections/snapchat/questions/org-chart-and-skip-level-pairs-bd331e92?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Snapchat Stories](https://darkinterview.com/collections/snapchat/questions/snapchat-stories-48ed9f99?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 10 more, listed [by type](#snapchat-interview-questions-by-type) below with their rounds
+- and 13 more, listed [by type](#snapchat-interview-questions-by-type) below with their rounds
 
 ## Snapchat interview questions by type
 
-The 18 active questions break down into 9 Coding, 5 System Design and 4 ML System Design.
+The 21 active questions break down into 10 Coding, 7 System Design and 4 ML System Design.
 
-### Coding · 9 questions
+### Coding · 10 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
@@ -66,18 +66,21 @@ The 18 active questions break down into 9 Coding, 5 System Design and 4 ML Syste
 | [LRU Cache](https://darkinterview.com/collections/snapchat/questions/lru-cache-fd5b3eea?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 | Medium Frequency |
 | [Most Stones Removed with Same Row or Column](https://darkinterview.com/collections/snapchat/questions/most-stones-removed-with-same-row-or-column-0d2f457a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 |  |
 | [Rate Limiter](https://darkinterview.com/collections/snapchat/questions/rate-limiter-b380798f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 |  |
+| [Split Array Largest Sum](https://darkinterview.com/collections/snapchat/questions/split-array-largest-sum-685c8713?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 | [ID Allocator](https://darkinterview.com/collections/snapchat/questions/id-allocator-3897a236?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Parent-Child Graph Traversal](https://darkinterview.com/collections/snapchat/questions/parent-child-graph-traversal-4caa8a20?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
-| [Chat Message Backend](https://darkinterview.com/collections/snapchat/questions/chat-message-backend-42abf539?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
+| [Chat Message Backend](https://darkinterview.com/collections/snapchat/questions/chat-message-backend-42abf539?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | Medium Frequency |
 | [Org Chart and Skip-Level Pairs](https://darkinterview.com/collections/snapchat/questions/org-chart-and-skip-level-pairs-bd331e92?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
 
-### System Design · 5 questions
+### System Design · 7 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
 | [Snapchat Stories](https://darkinterview.com/collections/snapchat/questions/snapchat-stories-48ed9f99?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Mar 2026 | Medium Frequency |
 | [Metrics Collection and Alerting System](https://darkinterview.com/collections/snapchat/questions/metrics-collection-and-alerting-system-fa9a502d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [CI/CD System with Control and Data Planes](https://darkinterview.com/collections/snapchat/questions/ci-cd-system-with-control-and-data-planes-fbde9921?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
+| [Instagram Memories](https://darkinterview.com/collections/snapchat/questions/instagram-memories-96c13745?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
+| [Limited-Quantity Discount Codes](https://darkinterview.com/collections/snapchat/questions/limited-quantity-discount-codes-490da808?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | New |
 | [Pre-Login User Challenge System](https://darkinterview.com/collections/snapchat/questions/pre-login-user-challenge-system-ea42aa8a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 |  |
 | [WhatsApp](https://darkinterview.com/collections/snapchat/questions/whatsapp-23d18653?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 

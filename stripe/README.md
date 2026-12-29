@@ -2,7 +2,7 @@
 
 # Stripe Interview Questions
 
-**40 Stripe interview questions** reported by candidates, most recently in Nov 2026: 28 Coding, 4 Debug, 4 Integration, 3 System Design and 1 ML System Design.
+**43 Stripe interview questions** reported by candidates, most recently in Dec 2026: 30 Coding, 4 Debug, 4 Integration, 4 System Design and 1 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/stripe?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -15,87 +15,89 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Rounds | Last reported |
 | --- | --- | --- | --- |
-| [Payment Invoice Reconciliation](./payment-invoice-reconciliation.md) | Coding | Online Assessment, Phone Screen, Onsite | Nov 2026 |
-| [Shipping Cost Calculator](./shipping-cost-calculator.md) | Coding | Online Assessment, Phone Screen, Onsite | Mar 2026 |
+| [Payment Invoice Reconciliation](./payment-invoice-reconciliation.md) | Coding | Online Assessment, Phone Screen, Onsite | Dec 2026 |
+| [Shipping Cost Calculator](./shipping-cost-calculator.md) | Coding | Online Assessment, Phone Screen, Onsite | Jun 2026 |
 
 ## Most recently reported Stripe questions
 
 | Question | Type | Reported |
 | --- | --- | --- |
-| [Payment Invoice Reconciliation](./payment-invoice-reconciliation.md) · **Free** | Coding | Nov 2026 |
-| [Transaction Rule Parser](https://darkinterview.com/collections/stripe/questions/transaction-rule-parser-e14ba712?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Deployment Window Scheduler](https://darkinterview.com/collections/stripe/questions/deployment-window-scheduler-e5123abf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Request Routing System](https://darkinterview.com/collections/stripe/questions/request-routing-system-20ce303a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Linked Merchant Matching](https://darkinterview.com/collections/stripe/questions/linked-merchant-matching-4ae9cc51?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Transaction Fee Calculator](https://darkinterview.com/collections/stripe/questions/transaction-fee-calculator-0d112b32?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Incident Monitor](https://darkinterview.com/collections/stripe/questions/incident-monitor-14f6d2a5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [RBAC Role Resolver](https://darkinterview.com/collections/stripe/questions/rbac-role-resolver-c277ed4b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Split Tender Payment Processing](https://darkinterview.com/collections/stripe/questions/split-tender-payment-processing-61c670dc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Merchant Payout Reserve Calculator](https://darkinterview.com/collections/stripe/questions/merchant-payout-reserve-calculator-7920852c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
+| [Payment Invoice Reconciliation](./payment-invoice-reconciliation.md) · **Free** | Coding | Dec 2026 |
+| [Subscription Email Scheduler](https://darkinterview.com/collections/stripe/questions/subscription-email-scheduler-90aba2b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Linked Merchant Matching](https://darkinterview.com/collections/stripe/questions/linked-merchant-matching-4ae9cc51?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [RBAC Role Resolver](https://darkinterview.com/collections/stripe/questions/rbac-role-resolver-c277ed4b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Payment Partner Routing](https://darkinterview.com/collections/stripe/questions/payment-partner-routing-6f9d0865?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Print Monthly Calendar](https://darkinterview.com/collections/stripe/questions/print-monthly-calendar-94978c4b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Card Range Obfuscation](https://darkinterview.com/collections/stripe/questions/card-range-obfuscation-b06d46a7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Payment Reconciliation](https://darkinterview.com/collections/stripe/questions/payment-reconciliation-ad2b6063?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Integration | Dec 2026 |
+| [Mako Template Engine](https://darkinterview.com/collections/stripe/questions/mako-template-engine-2b214f8e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Debug | Dec 2026 |
+| [Ledger System](https://darkinterview.com/collections/stripe/questions/ledger-system-4f389d34?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
 
 ## Stripe interview questions by round
 
 Where in the Stripe interview process each question was reported. A question reported in more than one round is counted in each.
 
-### Online Assessment · 15 questions
+### Online Assessment · 17 questions
 
 - [Incident Monitor](https://darkinterview.com/collections/stripe/questions/incident-monitor-14f6d2a5?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Chat Billing Calculation](https://darkinterview.com/collections/stripe/questions/chat-billing-calculation-e601a23b?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Split Tender Payment Processing](https://darkinterview.com/collections/stripe/questions/split-tender-payment-processing-61c670dc?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [Chat Billing Calculation](https://darkinterview.com/collections/stripe/questions/chat-billing-calculation-e601a23b?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [Card Range Obfuscation](https://darkinterview.com/collections/stripe/questions/card-range-obfuscation-b06d46a7?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Financial Account Ledger](https://darkinterview.com/collections/stripe/questions/financial-account-ledger-5bf57ed1?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Payment Partner Routing](https://darkinterview.com/collections/stripe/questions/payment-partner-routing-6f9d0865?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 10 more, listed [by type](#stripe-interview-questions-by-type) below with their rounds
+- and 12 more, listed [by type](#stripe-interview-questions-by-type) below with their rounds
 
-### Phone Screen · 22 questions
+### Phone Screen · 23 questions
 
 - [Linked Merchant Matching](https://darkinterview.com/collections/stripe/questions/linked-merchant-matching-4ae9cc51?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- [Task and Subtask CSV Processing](https://darkinterview.com/collections/stripe/questions/task-and-subtask-csv-processing-0fce75a1?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [RBAC Role Resolver](https://darkinterview.com/collections/stripe/questions/rbac-role-resolver-c277ed4b?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [Task and Subtask CSV Processing](https://darkinterview.com/collections/stripe/questions/task-and-subtask-csv-processing-0fce75a1?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Bank Account Balance Lookup and Monthly Reconciliation](https://darkinterview.com/collections/stripe/questions/bank-account-balance-lookup-and-monthly-reconciliation-fdbd64a4?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Factory Cost Optimizer](https://darkinterview.com/collections/stripe/questions/factory-cost-optimizer-c039a7f2?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 17 more, listed [by type](#stripe-interview-questions-by-type) below with their rounds
+- and 18 more, listed [by type](#stripe-interview-questions-by-type) below with their rounds
 
-### Onsite · 21 questions
+### Onsite · 22 questions
 
 - [Account Balance Manager](https://darkinterview.com/collections/stripe/questions/account-balance-manager-07b4da76?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [String Path Compression](https://darkinterview.com/collections/stripe/questions/string-path-compression-da3a6991?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Worker Task Assignment](https://darkinterview.com/collections/stripe/questions/worker-task-assignment-f5cf12aa?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Payment Reconciliation](https://darkinterview.com/collections/stripe/questions/payment-reconciliation-ad2b6063?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Colander Validation Library](https://darkinterview.com/collections/stripe/questions/colander-validation-library-e547b642?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 16 more, listed [by type](#stripe-interview-questions-by-type) below with their rounds
+- and 17 more, listed [by type](#stripe-interview-questions-by-type) below with their rounds
 
 ## Stripe interview questions by type
 
-The 40 active questions break down into 28 Coding, 4 Debug, 4 Integration, 3 System Design and 1 ML System Design.
+The 43 active questions break down into 30 Coding, 4 Debug, 4 Integration, 4 System Design and 1 ML System Design.
 
-### Coding · 28 questions
+### Coding · 30 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Payment Invoice Reconciliation](./payment-invoice-reconciliation.md) · **Free** | Online Assessment, Phone Screen, Onsite | Nov 2026 | High Frequency |
+| [Payment Invoice Reconciliation](./payment-invoice-reconciliation.md) · **Free** | Online Assessment, Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Transaction Rule Parser](https://darkinterview.com/collections/stripe/questions/transaction-rule-parser-e14ba712?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Subscription Email Scheduler](https://darkinterview.com/collections/stripe/questions/subscription-email-scheduler-90aba2b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Onsite | Sep 2026 | High Frequency |
+| [Subscription Email Scheduler](https://darkinterview.com/collections/stripe/questions/subscription-email-scheduler-90aba2b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Onsite | Dec 2026 | High Frequency |
 | [Data Verification](https://darkinterview.com/collections/stripe/questions/data-verification-cfcd7f33?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
-| [Deployment Window Scheduler](https://darkinterview.com/collections/stripe/questions/deployment-window-scheduler-e5123abf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Nov 2026 | High Frequency |
+| [Linked Merchant Matching](https://darkinterview.com/collections/stripe/questions/linked-merchant-matching-4ae9cc51?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | High Frequency |
 | [Request Routing System](https://darkinterview.com/collections/stripe/questions/request-routing-system-20ce303a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Nov 2026 | High Frequency |
-| [Linked Merchant Matching](https://darkinterview.com/collections/stripe/questions/linked-merchant-matching-4ae9cc51?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Deployment Window Scheduler](https://darkinterview.com/collections/stripe/questions/deployment-window-scheduler-e5123abf?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Nov 2026 | High Frequency |
 | [Transaction Fee Calculator](https://darkinterview.com/collections/stripe/questions/transaction-fee-calculator-0d112b32?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Account Balance Manager](https://darkinterview.com/collections/stripe/questions/account-balance-manager-07b4da76?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | May 2026 | High Frequency |
+| [Shipping Cost Calculator](./shipping-cost-calculator.md) · **Free** | Online Assessment, Phone Screen, Onsite | Jun 2026 | High Frequency |
 | [Bit Font Renderer](https://darkinterview.com/collections/stripe/questions/bit-font-renderer-b8820dd8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Onsite | Apr 2026 | High Frequency |
-| [Shipping Cost Calculator](./shipping-cost-calculator.md) · **Free** | Online Assessment, Phone Screen, Onsite | Mar 2026 | High Frequency |
 | [Incident Monitor](https://darkinterview.com/collections/stripe/questions/incident-monitor-14f6d2a5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 | High Frequency |
 | [Dataset Join](https://darkinterview.com/collections/stripe/questions/dataset-join-6e081853?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Onsite | May 2026 | Medium Frequency |
+| [RBAC Role Resolver](https://darkinterview.com/collections/stripe/questions/rbac-role-resolver-c277ed4b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | Medium Frequency |
+| [Split Tender Payment Processing](https://darkinterview.com/collections/stripe/questions/split-tender-payment-processing-61c670dc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 | Medium Frequency |
 | [Task and Subtask CSV Processing](https://darkinterview.com/collections/stripe/questions/task-and-subtask-csv-processing-0fce75a1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 | Medium Frequency |
 | [Chat Billing Calculation](https://darkinterview.com/collections/stripe/questions/chat-billing-calculation-e601a23b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Apr 2026 | Medium Frequency |
-| [RBAC Role Resolver](https://darkinterview.com/collections/stripe/questions/rbac-role-resolver-c277ed4b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | Medium Frequency |
-| [Split Tender Payment Processing](https://darkinterview.com/collections/stripe/questions/split-tender-payment-processing-61c670dc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 | Medium Frequency |
+| [Payment Partner Routing](https://darkinterview.com/collections/stripe/questions/payment-partner-routing-6f9d0865?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Onsite | Dec 2026 |  |
+| [Print Monthly Calendar](https://darkinterview.com/collections/stripe/questions/print-monthly-calendar-94978c4b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen | Dec 2026 | New |
 | [Bank Account Balance Lookup and Monthly Reconciliation](https://darkinterview.com/collections/stripe/questions/bank-account-balance-lookup-and-monthly-reconciliation-fdbd64a4?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
+| [Card Range Obfuscation](https://darkinterview.com/collections/stripe/questions/card-range-obfuscation-b06d46a7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Dec 2026 | New |
 | [Factory Cost Optimizer](https://darkinterview.com/collections/stripe/questions/factory-cost-optimizer-c039a7f2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
 | [Financial Account Ledger](https://darkinterview.com/collections/stripe/questions/financial-account-ledger-5bf57ed1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Sep 2026 |  |
-| [Merchant Payout Reserve Calculator](https://darkinterview.com/collections/stripe/questions/merchant-payout-reserve-calculator-7920852c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
-| [Merchant Payout Scheduler](https://darkinterview.com/collections/stripe/questions/merchant-payout-scheduler-d74abdc6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
-| [Payment Partner Routing](https://darkinterview.com/collections/stripe/questions/payment-partner-routing-6f9d0865?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 | New |
-| [Reliable LLM API Call with Retries](https://darkinterview.com/collections/stripe/questions/reliable-llm-api-call-with-retries-10aebb89?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 | New |
+| [Merchant Payout Reserve Calculator](https://darkinterview.com/collections/stripe/questions/merchant-payout-reserve-calculator-7920852c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
+| [Merchant Payout Scheduler](https://darkinterview.com/collections/stripe/questions/merchant-payout-scheduler-d74abdc6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
+| [Reliable LLM API Call with Retries](https://darkinterview.com/collections/stripe/questions/reliable-llm-api-call-with-retries-10aebb89?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 |  |
 | [String Path Compression](https://darkinterview.com/collections/stripe/questions/string-path-compression-da3a6991?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Apr 2026 |  |
 | [Worker Task Assignment](https://darkinterview.com/collections/stripe/questions/worker-task-assignment-f5cf12aa?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jan 2026 |  |
 | [Working Hours Time Slots](https://darkinterview.com/collections/stripe/questions/working-hours-time-slots-db2d5c4e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
@@ -105,27 +107,28 @@ The 40 active questions break down into 28 Coding, 4 Debug, 4 Integration, 3 Sys
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Mako Template Engine](https://darkinterview.com/collections/stripe/questions/mako-template-engine-2b214f8e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jun 2026 | High Frequency |
+| [Mako Template Engine](https://darkinterview.com/collections/stripe/questions/mako-template-engine-2b214f8e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
 | [Colander Validation Library](https://darkinterview.com/collections/stripe/questions/colander-validation-library-e547b642?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | High Frequency |
 | [Requests Library](https://darkinterview.com/collections/stripe/questions/requests-library-2198ae3d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Sep 2026 | Medium Frequency |
-| [Moshi JSON Library](https://darkinterview.com/collections/stripe/questions/moshi-json-library-a84c51c1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 |  |
+| [Moshi JSON Library](https://darkinterview.com/collections/stripe/questions/moshi-json-library-a84c51c1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
 
 ### Integration · 4 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
 | [Bike Map](https://darkinterview.com/collections/stripe/questions/bike-map-4814cf0a?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment, Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Payment Reconciliation](https://darkinterview.com/collections/stripe/questions/payment-reconciliation-ad2b6063?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | High Frequency |
-| [Request Replay](https://darkinterview.com/collections/stripe/questions/request-replay-d3f3c919?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | New |
+| [Payment Reconciliation](https://darkinterview.com/collections/stripe/questions/payment-reconciliation-ad2b6063?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | High Frequency |
+| [Request Replay](https://darkinterview.com/collections/stripe/questions/request-replay-d3f3c919?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
 | [Tabular Data Neural Network](https://darkinterview.com/collections/stripe/questions/tabular-data-neural-network-383a49cc?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 
-### System Design · 3 questions
+### System Design · 4 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Ledger System](https://darkinterview.com/collections/stripe/questions/ledger-system-4f389d34?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Nov 2026 | High Frequency |
-| [Feature Flag SDK](https://darkinterview.com/collections/stripe/questions/feature-flag-sdk-d04e50f0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 | Medium Frequency |
+| [Ledger System](https://darkinterview.com/collections/stripe/questions/ledger-system-4f389d34?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Dec 2026 | High Frequency |
+| [Feature Flag SDK](https://darkinterview.com/collections/stripe/questions/feature-flag-sdk-d04e50f0?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | High Frequency |
 | [Metric Counter Library](https://darkinterview.com/collections/stripe/questions/metric-counter-library-dca55ee2?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Aug 2026 |  |
+| [Extensible Notification System](https://darkinterview.com/collections/stripe/questions/extensible-notification-system-f36f1cbd?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 | New |
 
 ### ML System Design · 1 question
 
