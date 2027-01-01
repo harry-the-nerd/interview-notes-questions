@@ -2,7 +2,7 @@
 
 # Snowflake Interview Questions
 
-**56 Snowflake interview questions** reported by candidates, most recently in Nov 2026: 42 Coding, 13 System Design and 1 ML System Design.
+**58 Snowflake interview questions** reported by candidates, most recently in Dec 2026: 43 Coding, 14 System Design and 1 ML System Design.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/snowflake?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -22,29 +22,29 @@ Questions marked **Free** are written up in full in this repo. Every other title
 
 | Question | Type | Reported |
 | --- | --- | --- |
+| [Design a Quota System](https://darkinterview.com/collections/snowflake/questions/design-a-quota-system-7333e321?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
 | [Closest Cake and Global Assignment](https://darkinterview.com/collections/snowflake/questions/closest-cake-and-global-assignment-1e1f11a8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Connect Four - Can Play Win](https://darkinterview.com/collections/snowflake/questions/connect-four-can-play-win-e4a915ca?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Design In-Memory File System](./design-in-memory-file-system.md) · **Free** | Coding | Nov 2026 |
+| [Min Stack](https://darkinterview.com/collections/snowflake/questions/min-stack-67278b7b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [LFU Cache](https://darkinterview.com/collections/snowflake/questions/lfu-cache-a9f99659?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Merge Two Binary Trees](https://darkinterview.com/collections/snowflake/questions/merge-two-binary-trees-d65dd1b7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Design a Logging Library for Web and Mobile](https://darkinterview.com/collections/snowflake/questions/design-a-logging-library-for-web-and-mobile-35d47fe5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Design TinyURL](https://darkinterview.com/collections/snowflake/questions/design-tinyurl-17dc3bf3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Tree Levels After Node Deletions II](./tree-levels-after-node-deletions-ii.md) · **Free** | Coding | Oct 2026 |
-| [SnowCal](https://darkinterview.com/collections/snowflake/questions/snowcal-541e5b4c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
-| [Boundary of Binary Tree](https://darkinterview.com/collections/snowflake/questions/boundary-of-binary-tree-73729a3c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 
 ## Snowflake interview questions by round
 
 Where in the Snowflake interview process each question was reported. A question reported in more than one round is counted in each.
 
-### Phone Screen · 48 questions
+### Phone Screen · 50 questions
 
-- [01 Matrix](https://darkinterview.com/collections/snowflake/questions/01-matrix-736ad15d?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Connect Four - Can Play Win](https://darkinterview.com/collections/snowflake/questions/connect-four-can-play-win-e4a915ca?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Course Schedule II](https://darkinterview.com/collections/snowflake/questions/course-schedule-ii-f472b575?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Rewrite Tree With Subtree Sums](https://darkinterview.com/collections/snowflake/questions/rewrite-tree-with-subtree-sums-384da830?utm_source=github&utm_medium=referral&utm_campaign=company-index)
+- [01 Matrix](https://darkinterview.com/collections/snowflake/questions/01-matrix-736ad15d?utm_source=github&utm_medium=referral&utm_campaign=company-index)
 - [Calculate Amount Paid in Taxes](https://darkinterview.com/collections/snowflake/questions/calculate-amount-paid-in-taxes-9abc7fd8?utm_source=github&utm_medium=referral&utm_campaign=company-index)
-- and 43 more, listed [by type](#snowflake-interview-questions-by-type) below with their rounds
+- and 45 more, listed [by type](#snowflake-interview-questions-by-type) below with their rounds
 
 ### Onsite · 19 questions
 
@@ -57,9 +57,9 @@ Where in the Snowflake interview process each question was reported. A question 
 
 ## Snowflake interview questions by type
 
-The 56 active questions break down into 42 Coding, 13 System Design and 1 ML System Design.
+The 58 active questions break down into 43 Coding, 14 System Design and 1 ML System Design.
 
-### Coding · 42 questions
+### Coding · 43 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
@@ -67,19 +67,19 @@ The 56 active questions break down into 42 Coding, 13 System Design and 1 ML Sys
 | [Tree Levels After Node Deletions II](./tree-levels-after-node-deletions-ii.md) · **Free** | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [SnowCal](https://darkinterview.com/collections/snowflake/questions/snowcal-541e5b4c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | High Frequency |
 | [Parallel Courses III](https://darkinterview.com/collections/snowflake/questions/parallel-courses-iii-958a83a5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Aug 2026 | Medium Frequency |
-| [01 Matrix](https://darkinterview.com/collections/snowflake/questions/01-matrix-736ad15d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 | Medium Frequency |
 | [Boundary of Binary Tree](https://darkinterview.com/collections/snowflake/questions/boundary-of-binary-tree-73729a3c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Oct 2026 | Medium Frequency |
 | [Connect Four - Can Play Win](https://darkinterview.com/collections/snowflake/questions/connect-four-can-play-win-e4a915ca?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | Medium Frequency |
 | [Course Schedule II](https://darkinterview.com/collections/snowflake/questions/course-schedule-ii-f472b575?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 | Medium Frequency |
 | [Design In-Memory File System](./design-in-memory-file-system.md) · **Free** | Phone Screen, Onsite | Nov 2026 | Medium Frequency |
 | [Rewrite Tree With Subtree Sums](https://darkinterview.com/collections/snowflake/questions/rewrite-tree-with-subtree-sums-384da830?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jul 2026 | Medium Frequency |
+| [01 Matrix](https://darkinterview.com/collections/snowflake/questions/01-matrix-736ad15d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Apr 2026 |  |
 | [Calculate Amount Paid in Taxes](https://darkinterview.com/collections/snowflake/questions/calculate-amount-paid-in-taxes-9abc7fd8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
 | [Design Key-Value Store with Transactions](https://darkinterview.com/collections/snowflake/questions/design-key-value-store-with-transactions-460cffb7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Distributed Tree Node Count](https://darkinterview.com/collections/snowflake/questions/distributed-tree-node-count-3f84dc19?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jul 2026 |  |
 | [Dynamic Blacklist Filter System (OOD)](https://darkinterview.com/collections/snowflake/questions/dynamic-blacklist-filter-system-ood-b286385b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Maximum Number of Events That Can Be Attended II](https://darkinterview.com/collections/snowflake/questions/maximum-number-of-events-that-can-be-attended-ii-59316b30?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
 | [Meeting Rooms II](https://darkinterview.com/collections/snowflake/questions/meeting-rooms-ii-1d6494cd?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Sep 2026 |  |
-| [Role Privilege Inheritance](https://darkinterview.com/collections/snowflake/questions/role-privilege-inheritance-f4a48628?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
+| [Min Stack](https://darkinterview.com/collections/snowflake/questions/min-stack-67278b7b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
 | [Time Range Event Counter](https://darkinterview.com/collections/snowflake/questions/time-range-event-counter-b7375645?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Tree Levels After Node Deletions](https://darkinterview.com/collections/snowflake/questions/tree-levels-after-node-deletions-e0eefcbe?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen, Onsite | Jun 2026 |  |
 | [Coin Change with Overpayment and Change Back](https://darkinterview.com/collections/snowflake/questions/coin-change-with-overpayment-and-change-back-3d908a55?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
@@ -90,15 +90,16 @@ The 56 active questions break down into 42 Coding, 13 System Design and 1 ML Sys
 | [Encode and Decode Strings](https://darkinterview.com/collections/snowflake/questions/encode-and-decode-strings-200249a7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Sep 2026 |  |
 | [Happy Number](https://darkinterview.com/collections/snowflake/questions/happy-number-789bb77e?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
 | [Kanban Board (React + TypeScript)](https://darkinterview.com/collections/snowflake/questions/kanban-board-react-typescript-c402767d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
-| [LFU Cache](https://darkinterview.com/collections/snowflake/questions/lfu-cache-a9f99659?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
+| [LFU Cache](https://darkinterview.com/collections/snowflake/questions/lfu-cache-a9f99659?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
 | [Maximum Number of Events That Can Be Attended](https://darkinterview.com/collections/snowflake/questions/maximum-number-of-events-that-can-be-attended-9c5e7b02?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jul 2026 |  |
 | [Maximum Profit in Job Scheduling](https://darkinterview.com/collections/snowflake/questions/maximum-profit-in-job-scheduling-99ae4a65?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
 | [Merge Intervals](https://darkinterview.com/collections/snowflake/questions/merge-intervals-e0df5990?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Feb 2026 |  |
-| [Merge Two Binary Trees](https://darkinterview.com/collections/snowflake/questions/merge-two-binary-trees-d65dd1b7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Merge Two Binary Trees](https://darkinterview.com/collections/snowflake/questions/merge-two-binary-trees-d65dd1b7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Number Transformation Path](https://darkinterview.com/collections/snowflake/questions/number-transformation-path-c200c27b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
 | [Perfect Binary Tree: Check and Minimum Repair](https://darkinterview.com/collections/snowflake/questions/perfect-binary-tree-check-and-minimum-repair-66a0d8b5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Recipe Sequence Matcher](https://darkinterview.com/collections/snowflake/questions/recipe-sequence-matcher-36fa8632?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jan 2026 |  |
 | [Reverse Alphanumeric Segments in a String](https://darkinterview.com/collections/snowflake/questions/reverse-alphanumeric-segments-in-a-string-fc90a05c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
+| [Role Privilege Inheritance](https://darkinterview.com/collections/snowflake/questions/role-privilege-inheritance-f4a48628?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 | [Set Card Game: Validate and Find Sets](https://darkinterview.com/collections/snowflake/questions/set-card-game-validate-and-find-sets-fd81b101?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Sort Records by Color](https://darkinterview.com/collections/snowflake/questions/sort-records-by-color-f4b1b2ee?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
 | [Step-By-Step Directions From a Binary Tree Node to Another](https://darkinterview.com/collections/snowflake/questions/step-by-step-directions-from-a-binary-tree-node-to-another-5634325f?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jan 2026 |  |
@@ -106,7 +107,7 @@ The 56 active questions break down into 42 Coding, 13 System Design and 1 ML Sys
 | [Top K Hash Tags](https://darkinterview.com/collections/snowflake/questions/top-k-hash-tags-8c6c313d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Feb 2026 |  |
 | [Web URL Crawler at Scale](https://darkinterview.com/collections/snowflake/questions/web-url-crawler-at-scale-e6c2a608?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jul 2026 |  |
 
-### System Design · 13 questions
+### System Design · 14 questions
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
@@ -116,9 +117,10 @@ The 56 active questions break down into 42 Coding, 13 System Design and 1 ML Sys
 | [Design a Web Crawler](https://darkinterview.com/collections/snowflake/questions/design-a-web-crawler-f512b740?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Design AI Jira Ticket Automation](https://darkinterview.com/collections/snowflake/questions/design-ai-jira-ticket-automation-03ad60a1?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Jun 2026 |  |
 | [Design Audit Logs Service](https://darkinterview.com/collections/snowflake/questions/design-audit-logs-service-5fa08d21?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Jun 2026 |  |
-| [Design TinyURL](https://darkinterview.com/collections/snowflake/questions/design-tinyurl-17dc3bf3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Design TinyURL](https://darkinterview.com/collections/snowflake/questions/design-tinyurl-17dc3bf3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Design a Data Loading System from S3 to a Database](https://darkinterview.com/collections/snowflake/questions/design-a-data-loading-system-from-s3-to-a-database-21bc12d6?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Oct 2026 |  |
 | [Design a Key-Value Store with Large Values on Disk](https://darkinterview.com/collections/snowflake/questions/design-a-key-value-store-with-large-values-on-disk-057a232d?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Feb 2026 |  |
+| [Design a Quota System](https://darkinterview.com/collections/snowflake/questions/design-a-quota-system-7333e321?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Dec 2026 |  |
 | [Design a SQL Query Notebook](https://darkinterview.com/collections/snowflake/questions/design-a-sql-query-notebook-9eddbea3?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
 | [Design an RPC Abstraction Layer](https://darkinterview.com/collections/snowflake/questions/design-an-rpc-abstraction-layer-5842e3f5?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | May 2026 |  |
 | [Google Calendar](https://darkinterview.com/collections/snowflake/questions/google-calendar-79c8f1fa?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Aug 2026 |  |
