@@ -2,7 +2,7 @@
 
 # Perplexity Interview Questions
 
-**12 Perplexity interview questions** reported by candidates, most recently in Nov 2026: 8 Coding, 3 System Design and 1 ML Coding.
+**12 Perplexity interview questions** reported by candidates, most recently in Dec 2026: 8 Coding, 3 System Design and 1 ML Coding.
 
 Questions marked **Free** are written up in full in this repo. Every other title links to the question's page on [DarkInterview](https://darkinterview.com/collections/perplexity?utm_source=github&utm_medium=referral&utm_campaign=company-index), where the full write-up is part of the Insider plan.
 
@@ -24,11 +24,11 @@ Also in this folder: [Stream Processing with Stop Words](./stream-stop-word-proc
 
 | Question | Type | Reported |
 | --- | --- | --- |
+| [Feature Flag System with Rule Matching (Multi-Part)](https://darkinterview.com/collections/perplexity/questions/feature-flag-system-with-rule-matching-multi-part-416ae9d7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Dec 2026 |
+| [Long-Running Agentic Query Execution](https://darkinterview.com/collections/perplexity/questions/long-running-agentic-query-execution-a441e7e7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Dec 2026 |
 | [In-Memory Unix File System](./in-memory-unix-file-system.md) · **Free** | Coding | Nov 2026 |
-| [Feature Flag System with Rule Matching (Multi-Part)](https://darkinterview.com/collections/perplexity/questions/feature-flag-system-with-rule-matching-multi-part-416ae9d7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Resource Reconciler (Plan and Apply Changes)](https://darkinterview.com/collections/perplexity/questions/resource-reconciler-plan-and-apply-changes-74f7465b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
 | [Banking System](https://darkinterview.com/collections/perplexity/questions/banking-system-863f9f18?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Nov 2026 |
-| [Long-Running Agentic Query Execution](https://darkinterview.com/collections/perplexity/questions/long-running-agentic-query-execution-a441e7e7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Agent Memory System](https://darkinterview.com/collections/perplexity/questions/agent-memory-system-2b6132d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | System Design | Nov 2026 |
 | [Sort Topic Names by Alphabetic Prefix and Numeric Suffix](https://darkinterview.com/collections/perplexity/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix-7b0b9c7c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Coding | Oct 2026 |
 | [Find Bad Data in a Large Clickstream Dataset](https://darkinterview.com/collections/perplexity/questions/find-bad-data-in-a-large-clickstream-dataset-05e78e80?utm_source=github&utm_medium=referral&utm_campaign=company-index) | ML Coding | Oct 2026 |
@@ -70,10 +70,10 @@ The 12 active questions break down into 8 Coding, 3 System Design and 1 ML Codin
 | --- | --- | --- | --- |
 | [Todo List (Official Practice Exercise)](./todo-list-ood.md) · **Free** | Phone Screen | May 2026 |  |
 | [In-Memory Unix File System](./in-memory-unix-file-system.md) · **Free** | Phone Screen | Nov 2026 | High Frequency |
-| [Feature Flag System with Rule Matching (Multi-Part)](https://darkinterview.com/collections/perplexity/questions/feature-flag-system-with-rule-matching-multi-part-416ae9d7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
-| [Resource Reconciler (Plan and Apply Changes)](https://darkinterview.com/collections/perplexity/questions/resource-reconciler-plan-and-apply-changes-74f7465b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 | New |
+| [Feature Flag System with Rule Matching (Multi-Part)](https://darkinterview.com/collections/perplexity/questions/feature-flag-system-with-rule-matching-multi-part-416ae9d7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | Medium Frequency |
+| [Resource Reconciler (Plan and Apply Changes)](https://darkinterview.com/collections/perplexity/questions/resource-reconciler-plan-and-apply-changes-74f7465b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Phone Screen | Nov 2026 |  |
 | [Sort Topic Names by Alphabetic Prefix and Numeric Suffix](https://darkinterview.com/collections/perplexity/questions/sort-topic-names-by-alphabetic-prefix-and-numeric-suffix-7b0b9c7c?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Oct 2026 |  |
-| [Banking System](https://darkinterview.com/collections/perplexity/questions/banking-system-863f9f18?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 | New |
+| [Banking System](https://darkinterview.com/collections/perplexity/questions/banking-system-863f9f18?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Nov 2026 |  |
 | [Byte Tokenizer](https://darkinterview.com/collections/perplexity/questions/byte-tokenizer-05a0a14b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Jan 2026 |  |
 | [Temporal Key-Value Store](https://darkinterview.com/collections/perplexity/questions/temporal-key-value-store-6edbb277?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Online Assessment | Feb 2026 |  |
 
@@ -81,8 +81,8 @@ The 12 active questions break down into 8 Coding, 3 System Design and 1 ML Codin
 
 | Question | Rounds | Last reported | Tag |
 | --- | --- | --- | --- |
-| [Long-Running Agentic Query Execution](https://darkinterview.com/collections/perplexity/questions/long-running-agentic-query-execution-a441e7e7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | Medium Frequency |
-| [Agent Memory System](https://darkinterview.com/collections/perplexity/questions/agent-memory-system-2b6132d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 | New |
+| [Long-Running Agentic Query Execution](https://darkinterview.com/collections/perplexity/questions/long-running-agentic-query-execution-a441e7e7?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Dec 2026 | High Frequency |
+| [Agent Memory System](https://darkinterview.com/collections/perplexity/questions/agent-memory-system-2b6132d8?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | Nov 2026 |  |
 | [Mint.com](https://darkinterview.com/collections/perplexity/questions/mint-com-a9b8210b?utm_source=github&utm_medium=referral&utm_campaign=company-index) | Onsite | May 2026 |  |
 
 ### ML Coding · 1 question
